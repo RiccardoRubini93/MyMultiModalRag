@@ -16,6 +16,7 @@ Usage:
 import argparse
 import asyncio
 import sys
+import time
 from pathlib import Path
 from raganything import RAGAnything
 
@@ -107,14 +108,19 @@ async def test_image_format_parsing(file_path: str):
     try:
         # Test image parsing with MinerU
         print("\n🔄 Testing image parsing with MinerU...")
+        print(f"   Using method: {rag.config.parse_method} (forced to 'ocr' for images)") 
+        print("   Calling rag.parse_document()...")
+        
+        start_parse_time = time.time()
         content_list, md_content = await rag.parse_document(
             file_path=str(file_path),
             output_dir="./test_output",
             parse_method="ocr",  # Images use OCR method
             display_stats=True,
         )
+        parse_duration = time.time() - start_parse_time
 
-        print("✅ Parsing successful!")
+        print(f"✅ Parsing successful! (took {parse_duration:.2f}s)")
         print(f"   📊 Content blocks: {len(content_list)}")
         print(f"   📝 Markdown length: {len(md_content)} characters")
 

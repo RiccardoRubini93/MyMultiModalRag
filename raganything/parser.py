@@ -621,6 +621,7 @@ class MineruParser(Parser):
             source: Model source
             vlm_url: When the backend is `vlm-sglang-client`, you need to specify the server_url
         """
+        print(f"DEBUG: Inside _run_mineru_command, input_path={input_path}")
         cmd = [
             "mineru",
             "-p",
@@ -657,10 +658,16 @@ class MineruParser(Parser):
             # Prepare subprocess parameters to hide console window on Windows
             import platform
             import threading
+            import time
+            import os
             from queue import Queue, Empty
 
             # Log the command being executed
             cls.logger.info(f"Executing mineru command: {' '.join(cmd)}")
+
+            # Prepare environment with unbuffered output
+            env = os.environ.copy()
+            env["PYTHONUNBUFFERED"] = "1"
 
             subprocess_kwargs = {
                 "stdout": subprocess.PIPE,
@@ -669,6 +676,7 @@ class MineruParser(Parser):
                 "encoding": "utf-8",
                 "errors": "ignore",
                 "bufsize": 1,  # Line buffered
+                "env": env,
             }
 
             # Hide console window on Windows
@@ -706,7 +714,13 @@ class MineruParser(Parser):
             stderr_thread.start()
 
             # Process output in real time
+            start_time = time.time()
+            last_log_time = time.time()
+            heartbeat_interval = 5.0  # Log every 5 seconds if no output
+
             while process.poll() is None:
+                activity_detected = False
+                
                 # Check stdout queue
                 try:
                     while True:
@@ -714,6 +728,7 @@ class MineruParser(Parser):
                         output_lines.append(line)
                         # Log mineru output with INFO level, prefixed with [MinerU]
                         cls.logger.info(f"[MinerU] {line}")
+                        activity_detected = True
                 except Empty:
                     pass
 
@@ -730,12 +745,20 @@ class MineruParser(Parser):
                             error_lines.append(error_message)
                         else:
                             cls.logger.info(f"[MinerU] {line}")
+                        activity_detected = True
                 except Empty:
                     pass
 
-                # Small delay to prevent busy waiting
-                import time
+                # Heartbeat logging if no activity
+                current_time = time.time()
+                if activity_detected:
+                    last_log_time = current_time
+                elif current_time - last_log_time > heartbeat_interval:
+                    elapsed = int(current_time - start_time)
+                    cls.logger.info(f"[MinerU] Process is still working... ({elapsed}s elapsed)")
+                    last_log_time = current_time
 
+                # Small delay to prevent busy waiting
                 time.sleep(0.1)
 
             # Process any remaining output after process completion
@@ -768,11 +791,12 @@ class MineruParser(Parser):
             stdout_thread.join(timeout=5)
             stderr_thread.join(timeout=5)
 
+            total_duration = time.time() - start_time
             if return_code != 0 or error_lines:
-                cls.logger.info("[MinerU] Command executed failed")
+                cls.logger.info(f"[MinerU] Command failed after {total_duration:.2f}s")
                 raise MineruExecutionError(return_code, error_lines)
             else:
-                cls.logger.info("[MinerU] Command executed successfully")
+                cls.logger.info(f"[MinerU] Command executed successfully in {total_duration:.2f}s")
 
         except MineruExecutionError:
             raise
@@ -812,9 +836,20 @@ class MineruParser(Parser):
 
         file_stem_subdir = output_dir / file_stem
         if file_stem_subdir.exists():
-            md_file = file_stem_subdir / method / f"{file_stem}.md"
-            json_file = file_stem_subdir / method / f"{file_stem}_content_list.json"
-            images_base_dir = file_stem_subdir / method
+            # Check if method subdir exists
+            method_subdir = file_stem_subdir / method
+            
+            # Special handling for OCR method in Mineru 2.0+
+            # If method is 'ocr' but 'ocr' folder doesn't exist, check for 'hybrid_ocr'
+            if method == "ocr" and not method_subdir.exists():
+                hybrid_ocr_subdir = file_stem_subdir / "hybrid_ocr"
+                if hybrid_ocr_subdir.exists():
+                     cls.logger.info(f"Using 'hybrid_ocr' directory instead of 'ocr'")
+                     method_subdir = hybrid_ocr_subdir
+
+            md_file = method_subdir / f"{file_stem}.md"
+            json_file = method_subdir / f"{file_stem}_content_list.json"
+            images_base_dir = method_subdir
 
         # Read markdown content
         md_content = ""
@@ -1040,6 +1075,7 @@ class MineruParser(Parser):
 
             try:
                 # Run mineru command (images are processed with OCR method)
+                print(f"DEBUG: Calling _run_mineru_command with input={actual_image_path}, output={base_output_dir}")
                 self._run_mineru_command(
                     input_path=actual_image_path,
                     output_dir=base_output_dir,
