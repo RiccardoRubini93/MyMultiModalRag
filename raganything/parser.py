@@ -614,14 +614,8 @@ class MineruParser(Parser):
             lang: Document language for OCR optimization
             backend: Parsing backend
             start_page: Starting page number (0-based)
-            end_page: Ending page number (0-based)
-            formula: Enable formula parsing
-            table: Enable table parsing
-            device: Inference device
-            source: Model source
-            vlm_url: When the backend is `vlm-sglang-client`, you need to specify the server_url
+                    vlm_url: When the backend is `vlm-sglang-client`, you need to specify the server_url
         """
-        print(f"DEBUG: Inside _run_mineru_command, input_path={input_path}")
         
         # Determine the expected output subdirectory name (mineru creates this)
         # e.g. input_path="foo.pdf" -> output_subdir="foo"
@@ -949,7 +943,6 @@ class MineruParser(Parser):
 
             try:
                 # Run mineru command (images are processed with OCR method)
-                print(f"DEBUG: Calling _run_mineru_command with input={actual_image_path}, output={base_output_dir}")
                 self._run_mineru_command(
                     input_path=actual_image_path,
                     output_dir=base_output_dir,

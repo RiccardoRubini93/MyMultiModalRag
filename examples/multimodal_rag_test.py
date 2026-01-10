@@ -9,7 +9,6 @@ This script verifies the complete pipeline:
 """
 
 import os
-os.environ["LOGURU_LEVEL"] = "WARNING"
 import argparse
 import asyncio
 import logging
@@ -33,8 +32,21 @@ LLM_MODEL = "gpt-4o-mini"
 VISION_MODEL = "gpt-4o"
 LOG_FILE = "raganything_example.log"
 
-def configure_logging():
-    """Configure logging to both terminal and file."""
+def configure_logging(verbose: bool = False):
+    """
+    Configure logging to both terminal and file.
+    
+    Args:
+        verbose: If True, show INFO logs. If False, only show ERRORs.
+    """
+    # Set Loguru level based on verbosity
+    try:
+        from loguru import logger
+        logger.remove()
+        logger.add(sys.stderr, level="INFO" if verbose else "ERROR")
+    except ImportError:
+        pass
+    
     # Create a custom logger
     log = logging.getLogger()
     
@@ -58,8 +70,19 @@ def configure_logging():
     # Stream Handler (Terminal)
     stream_handler = logging.StreamHandler(sys.stdout)
     stream_handler.setFormatter(formatter)
-    stream_handler.setLevel(logging.WARNING)  # Only show WARNING/ERROR in terminal
+    
+    # Set level based on verbosity
+    log_level = logging.INFO if verbose else logging.ERROR
+    stream_handler.setLevel(log_level)
     log.addHandler(stream_handler)
+
+    # Silence specific noisy loggers if not verbose
+    target_level = logging.INFO if verbose else logging.ERROR
+    logging.getLogger("lightrag").setLevel(target_level)
+    logging.getLogger("raganything").setLevel(target_level)
+    logging.getLogger("httpx").setLevel(target_level)
+    logging.getLogger("openai").setLevel(target_level)
+    logging.getLogger("huggingface_hub").setLevel(target_level)
 
     # Use print for user-facing info since logging is now filtered
     # print(f"✅ Logging initialized. Output will be saved to: {LOG_FILE}")
@@ -69,8 +92,8 @@ def log_model_usage(model_name: str, input_text: str):
     est_tokens = len(input_text) // 4  # Rough estimate
     logging.info(f"🤖 Calling Model: {model_name} | Est. Input Tokens: ~{est_tokens}")
 
-async def run_e2e_test(file_path: str, api_key: str, base_url: str = None):
-    configure_logging()
+async def run_e2e_test(file_path: str, api_key: str, verbose: bool = False, base_url: str = None):
+    configure_logging(verbose=verbose)
     print(f"🧪 Starting E2E Multimodal RAG Test for: {file_path}")
     logging.info(f"🧪 Starting E2E Multimodal RAG Test for: {file_path}")
     logging.info(f"📐 Configuration: Embedding={EMBEDDING_MODEL} ({EMBEDDING_DIM}d), LLM={LLM_MODEL}, Vision={VISION_MODEL}")
@@ -136,7 +159,7 @@ async def run_e2e_test(file_path: str, api_key: str, base_url: str = None):
     )
 
     # Force logging configuration again to remove handlers added by RAGAnything/libraries
-    configure_logging()
+    configure_logging(verbose=verbose)
 
     # 4. Ingestion
     if os.path.exists(file_path):
@@ -190,6 +213,7 @@ def main():
     parser = argparse.ArgumentParser(description="E2E Multimodal RAG Test (Interactive)")
     parser.add_argument("--file", required=True, help="Path to input file")
     parser.add_argument("--force", action="store_true", help="Force clean run by deleting storage and output directories")
+    parser.add_argument("--verbose", action="store_true", help="Show verbose logs (INFO/WARNING). Default is ERROR only.")
     args = parser.parse_args()
 
     # Handle force flag
@@ -220,7 +244,7 @@ def main():
         return
 
     # No need to call configure_logging here, it's called inside run_e2e_test
-    asyncio.run(run_e2e_test(args.file, api_key))
+    asyncio.run(run_e2e_test(args.file, api_key, verbose=args.verbose))
 
 if __name__ == "__main__":
     main()
