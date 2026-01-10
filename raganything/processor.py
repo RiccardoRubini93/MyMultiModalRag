@@ -1481,6 +1481,40 @@ class ProcessorMixin:
             file_path, output_dir, parse_method, display_stats, **kwargs
         )
 
+        # Step 1.5: Optimize extracted images
+        # Force resize to max 1024px to speed up VLM processing
+        try:
+            from PIL import Image
+            for item in content_list:
+                if item.get("type") == "image" and item.get("img_path"):
+                    img_path = item["img_path"]
+                    # Handle relative paths if necessary (usually robust libraries handle both)
+                    if not os.path.isabs(img_path) and output_dir:
+                        full_path = os.path.join(output_dir, img_path)
+                    else:
+                        full_path = img_path
+                        
+                    if os.path.exists(full_path):
+                        try:
+                            with Image.open(full_path) as img:
+                                if img.mode in ('RGBA', 'P'): 
+                                    img = img.convert('RGB')
+                                
+                                max_size = 512
+                                ratio = min(max_size / img.width, max_size / img.height)
+                                if ratio < 1.0:
+                                    new_size = (int(img.width * ratio), int(img.height * ratio))
+                                    self.logger.info(f"Optimizing extracted image {os.path.basename(full_path)}: {img.size} -> {new_size}")
+                                    img = img.resize(new_size, Image.Resampling.LANCZOS)
+                                    img.save(full_path, "JPEG", quality=90, optimize=True)
+                        except Exception as e:
+                            self.logger.warning(f"Failed to optimize image {full_path}: {e}")
+
+        except ImportError:
+            self.logger.warning("Pillow not installed, skipping image optimization")
+        except Exception as e:
+             self.logger.warning(f"Error during image optimization batch: {e}")
+
         # Use provided doc_id or fall back to content-based doc_id
         if doc_id is None:
             doc_id = content_based_doc_id

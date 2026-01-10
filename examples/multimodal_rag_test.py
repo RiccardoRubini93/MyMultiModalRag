@@ -9,6 +9,7 @@ This script verifies the complete pipeline:
 """
 
 import os
+os.environ["LOGURU_LEVEL"] = "WARNING"
 import argparse
 import asyncio
 import logging
@@ -23,7 +24,6 @@ from lightrag.utils import EmbeddingFunc, logger, set_verbose_debug
 from raganything import RAGAnything, RAGAnythingConfig
 from dotenv import load_dotenv
 
-# Load environment variables
 load_dotenv(dotenv_path=".env", override=False)
 
 # Constants
@@ -37,6 +37,10 @@ def configure_logging():
     """Configure logging to both terminal and file."""
     # Create a custom logger
     log = logging.getLogger()
+    
+    # Force clean all handlers from root logger (including those added by libraries)
+    log.handlers = []
+    
     log.setLevel(logging.INFO)
 
     # Clear existing handlers
@@ -54,9 +58,11 @@ def configure_logging():
     # Stream Handler (Terminal)
     stream_handler = logging.StreamHandler(sys.stdout)
     stream_handler.setFormatter(formatter)
+    stream_handler.setLevel(logging.WARNING)  # Only show WARNING/ERROR in terminal
     log.addHandler(stream_handler)
 
-    print(f"✅ Logging initialized. Output will be saved to: {LOG_FILE}")
+    # Use print for user-facing info since logging is now filtered
+    # print(f"✅ Logging initialized. Output will be saved to: {LOG_FILE}")
 
 def log_model_usage(model_name: str, input_text: str):
     """Log model usage estimates."""
@@ -65,6 +71,7 @@ def log_model_usage(model_name: str, input_text: str):
 
 async def run_e2e_test(file_path: str, api_key: str, base_url: str = None):
     configure_logging()
+    print(f"🧪 Starting E2E Multimodal RAG Test for: {file_path}")
     logging.info(f"🧪 Starting E2E Multimodal RAG Test for: {file_path}")
     logging.info(f"📐 Configuration: Embedding={EMBEDDING_MODEL} ({EMBEDDING_DIM}d), LLM={LLM_MODEL}, Vision={VISION_MODEL}")
     
@@ -118,6 +125,7 @@ async def run_e2e_test(file_path: str, api_key: str, base_url: str = None):
     )
 
     # 3. Initialize RAG
+    print("🔄 Initializing RAGAnything...")
     logging.info("🔄 Initializing RAGAnything...")
     # Explicitly pass embedding_dim to LightRAG via lightrag_kwargs to avoid 1024 default mismatch
     rag = RAGAnything(
@@ -127,14 +135,19 @@ async def run_e2e_test(file_path: str, api_key: str, base_url: str = None):
         embedding_func=embedding_func
     )
 
+    # Force logging configuration again to remove handlers added by RAGAnything/libraries
+    configure_logging()
+
     # 4. Ingestion
     if os.path.exists(file_path):
+        print("📂 Ingesting document (this may take a while)...")
         logging.info("📂 Ingesting document (this may take a while)...")
         await rag.process_document_complete(
             file_path=file_path, 
             output_dir="./test_output_e2e", 
             parse_method="auto"
         )
+        print("✅ Ingestion complete!")
         logging.info("✅ Ingestion complete!")
     else:
         logging.warning(f"File {file_path} not found. Skipping ingestion, assuming data is already in {working_dir}...")
@@ -176,7 +189,30 @@ async def run_e2e_test(file_path: str, api_key: str, base_url: str = None):
 def main():
     parser = argparse.ArgumentParser(description="E2E Multimodal RAG Test (Interactive)")
     parser.add_argument("--file", required=True, help="Path to input file")
+    parser.add_argument("--force", action="store_true", help="Force clean run by deleting storage and output directories")
     args = parser.parse_args()
+
+    # Handle force flag
+    if args.force:
+        import shutil
+        dirs_to_clean = ["./rag_storage_e2e", "./test_output_e2e"]
+        print("⚠️  Force flag detected. Cleaning up previous run data...")
+        for d in dirs_to_clean:
+            if os.path.exists(d):
+                try:
+                    shutil.rmtree(d)
+                    print(f"   Deleted: {d}")
+                except Exception as e:
+                    print(f"   Failed to delete {d}: {e}")
+        
+        # Also remove the log file if it exists
+        if os.path.exists(LOG_FILE):
+             try:
+                os.remove(LOG_FILE)
+                print(f"   Deleted: {LOG_FILE}")
+             except Exception as e:
+                print(f"   Failed to delete {LOG_FILE}: {e}")
+        print("✅ Cleanup complete.")
 
     api_key = os.getenv("LLM_BINDING_API_KEY")
     if not api_key:

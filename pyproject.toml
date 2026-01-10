@@ -24,7 +24,10 @@ dependencies = [
     "huggingface_hub",
     "lightrag-hku",
     "mineru[core]",
+    "pillow>=11.3.0",
+    "streamlit>=1.52.2",
     "tqdm",
+    "watchdog>=6.0.0",
 ]
 
 [project.optional-dependencies]

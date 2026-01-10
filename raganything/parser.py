@@ -622,6 +622,19 @@ class MineruParser(Parser):
             vlm_url: When the backend is `vlm-sglang-client`, you need to specify the server_url
         """
         print(f"DEBUG: Inside _run_mineru_command, input_path={input_path}")
+        
+        # Determine the expected output subdirectory name (mineru creates this)
+        # e.g. input_path="foo.pdf" -> output_subdir="foo"
+        try:
+            input_name = Path(input_path).stem
+            expected_output_path = Path(output_dir) / input_name
+            if expected_output_path.exists() and expected_output_path.is_dir():
+                print(f"DEBUG: Removing existing output directory to prevent hanging: {expected_output_path}")
+                import shutil
+                shutil.rmtree(expected_output_path)
+        except Exception as e:
+             cls.logger.warning(f"Could not clean output directory: {e}")
+
         cmd = [
             "mineru",
             "-p",
@@ -651,169 +664,30 @@ class MineruParser(Parser):
         if vlm_url:
             cmd.extend(["-u", vlm_url])
 
-        output_lines = []
-        error_lines = []
-
         try:
-            # Prepare subprocess parameters to hide console window on Windows
-            import platform
-            import threading
-            import time
+            # Simplified execution to avoid buffering issues with progress bars
+            # This allows Mineru to print directly to stdout/stderr (visible in terminal)
             import os
-            from queue import Queue, Empty
-
-            # Log the command being executed
-            cls.logger.info(f"Executing mineru command: {' '.join(cmd)}")
-
-            # Prepare environment with unbuffered output
+            import subprocess
+            
             env = os.environ.copy()
-            env["PYTHONUNBUFFERED"] = "1"
+            # env["PYTHONUNBUFFERED"] = "1" # Not strictly needed if not capturing
 
-            subprocess_kwargs = {
-                "stdout": subprocess.PIPE,
-                "stderr": subprocess.PIPE,
-                "text": True,
-                "encoding": "utf-8",
-                "errors": "ignore",
-                "bufsize": 1,  # Line buffered
-                "env": env,
-            }
-
-            # Hide console window on Windows
-            if platform.system() == "Windows":
-                subprocess_kwargs["creationflags"] = subprocess.CREATE_NO_WINDOW
-
-            # Function to read output from subprocess and add to queue
-            def enqueue_output(pipe, queue, prefix):
-                try:
-                    for line in iter(pipe.readline, ""):
-                        if line.strip():  # Only add non-empty lines
-                            queue.put((prefix, line.strip()))
-                    pipe.close()
-                except Exception as e:
-                    queue.put((prefix, f"Error reading {prefix}: {e}"))
-
-            # Start subprocess
-            process = subprocess.Popen(cmd, **subprocess_kwargs)
-
-            # Create queues for stdout and stderr
-            stdout_queue = Queue()
-            stderr_queue = Queue()
-
-            # Start threads to read output
-            stdout_thread = threading.Thread(
-                target=enqueue_output, args=(process.stdout, stdout_queue, "STDOUT")
-            )
-            stderr_thread = threading.Thread(
-                target=enqueue_output, args=(process.stderr, stderr_queue, "STDERR")
-            )
-
-            stdout_thread.daemon = True
-            stderr_thread.daemon = True
-            stdout_thread.start()
-            stderr_thread.start()
-
-            # Process output in real time
-            start_time = time.time()
-            last_log_time = time.time()
-            heartbeat_interval = 5.0  # Log every 5 seconds if no output
-
-            while process.poll() is None:
-                activity_detected = False
-                
-                # Check stdout queue
-                try:
-                    while True:
-                        prefix, line = stdout_queue.get_nowait()
-                        output_lines.append(line)
-                        # Log mineru output with INFO level, prefixed with [MinerU]
-                        cls.logger.info(f"[MinerU] {line}")
-                        activity_detected = True
-                except Empty:
-                    pass
-
-                # Check stderr queue
-                try:
-                    while True:
-                        prefix, line = stderr_queue.get_nowait()
-                        # Log mineru errors with WARNING level
-                        if "warning" in line.lower():
-                            cls.logger.warning(f"[MinerU] {line}")
-                        elif "error" in line.lower():
-                            cls.logger.error(f"[MinerU] {line}")
-                            error_message = line.split("\n")[0]
-                            error_lines.append(error_message)
-                        else:
-                            cls.logger.info(f"[MinerU] {line}")
-                        activity_detected = True
-                except Empty:
-                    pass
-
-                # Heartbeat logging if no activity
-                current_time = time.time()
-                if activity_detected:
-                    last_log_time = current_time
-                elif current_time - last_log_time > heartbeat_interval:
-                    elapsed = int(current_time - start_time)
-                    cls.logger.info(f"[MinerU] Process is still working... ({elapsed}s elapsed)")
-                    last_log_time = current_time
-
-                # Small delay to prevent busy waiting
-                time.sleep(0.1)
-
-            # Process any remaining output after process completion
-            try:
-                while True:
-                    prefix, line = stdout_queue.get_nowait()
-                    output_lines.append(line)
-                    cls.logger.info(f"[MinerU] {line}")
-            except Empty:
-                pass
-
-            try:
-                while True:
-                    prefix, line = stderr_queue.get_nowait()
-                    if "warning" in line.lower():
-                        cls.logger.warning(f"[MinerU] {line}")
-                    elif "error" in line.lower():
-                        cls.logger.error(f"[MinerU] {line}")
-                        error_message = line.split("\n")[0]
-                        error_lines.append(error_message)
-                    else:
-                        cls.logger.info(f"[MinerU] {line}")
-            except Empty:
-                pass
-
-            # Wait for process to complete and get return code
-            return_code = process.wait()
-
-            # Wait for threads to finish
-            stdout_thread.join(timeout=5)
-            stderr_thread.join(timeout=5)
-
-            total_duration = time.time() - start_time
-            if return_code != 0 or error_lines:
-                cls.logger.info(f"[MinerU] Command failed after {total_duration:.2f}s")
-                raise MineruExecutionError(return_code, error_lines)
+            cls.logger.info(f"Executing mineru command (direct output): {' '.join(cmd)}")
+            
+            # Run directly, inheriting stdout/stderr
+            result = subprocess.run(cmd, env=env, check=False)
+            
+            if result.returncode == 0:
+                cls.logger.info("Mineru command executed successfully")
+                return True
             else:
-                cls.logger.info(f"[MinerU] Command executed successfully in {total_duration:.2f}s")
+                cls.logger.error(f"Mineru command failed with return code {result.returncode}")
+                return False
 
-        except MineruExecutionError:
-            raise
-        except subprocess.CalledProcessError as e:
-            cls.logger.error(f"Error running mineru subprocess command: {e}")
-            cls.logger.error(f"Command: {' '.join(cmd)}")
-            cls.logger.error(f"Return code: {e.returncode}")
-            raise
-        except FileNotFoundError:
-            raise RuntimeError(
-                "mineru command not found. Please ensure MinerU 2.0 is properly installed:\n"
-                "pip install -U 'mineru[core]' or uv pip install -U 'mineru[core]'"
-            )
         except Exception as e:
-            error_message = f"Unexpected error running mineru command: {e}"
-            cls.logger.error(error_message)
-            raise RuntimeError(error_message) from e
+            cls.logger.error(f"Error running mineru command: {e}")
+            return False
 
     @classmethod
     def _read_output_files(
@@ -1063,7 +937,7 @@ class MineruParser(Parser):
                         f"Failed to convert image {image_path.name}: {str(e)}"
                     )
 
-            name_without_suff = image_path.stem
+            name_without_suff = actual_image_path.stem
 
             # Prepare output directory
             if output_dir:
