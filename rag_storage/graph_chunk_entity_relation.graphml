@@ -1,0 +1,2036 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d13" for="edge" attr.name="truncate" attr.type="string" />
+  <key id="d12" for="edge" attr.name="created_at" attr.type="long" />
+  <key id="d11" for="edge" attr.name="file_path" attr.type="string" />
+  <key id="d10" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d9" for="edge" attr.name="keywords" attr.type="string" />
+  <key id="d8" for="edge" attr.name="description" attr.type="string" />
+  <key id="d7" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d6" for="node" attr.name="truncate" attr.type="string" />
+  <key id="d5" for="node" attr.name="created_at" attr.type="long" />
+  <key id="d4" for="node" attr.name="file_path" attr.type="string" />
+  <key id="d3" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d2" for="node" attr.name="description" attr.type="string" />
+  <key id="d1" for="node" attr.name="entity_type" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_id" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="Graph">
+      <data key="d0">Graph</data>
+      <data key="d1">concept</data>
+      <data key="d2">Graph is a mathematical representation of a set of objects where some pairs of objects are connected by edges.</data>
+      <data key="d3">chunk-4b035638568b88fec40a9896d0d89cc4</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145501</data>
+      <data key="d6" />
+    </node>
+    <node id="VCII">
+      <data key="d0">VCII</data>
+      <data key="d1">concept</data>
+      <data key="d2">VCII is likely a research group or project associated with the context of experimental results.&lt;SEP&gt;VCII refers to a concept related to visual computation and interpretation inferred from the context.</data>
+      <data key="d3">chunk-4b035638568b88fec40a9896d0d89cc4&lt;SEP&gt;chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="VGB">
+      <data key="d0">VGB</data>
+      <data key="d1">concept</data>
+      <data key="d2">VGB appears to be an organization or framework relevant to the overall documentation or analysis of data.&lt;SEP&gt;VGB is another concept mentioned in the context, likely associated with the graphical representation and data relationships.&lt;SEP&gt;VGB refers to a specific methodology mentioned in the context of experimental results related to data extraction.</data>
+      <data key="d3">chunk-4b035638568b88fec40a9896d0d89cc4&lt;SEP&gt;chunk-506cf31723152d27c01bd25ab2aac321&lt;SEP&gt;chunk-e58d0f43c91e3870d82a4610b6dd1d9a</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Multi-model VCTB">
+      <data key="d0">Multi-model VCTB</data>
+      <data key="d1">concept</data>
+      <data key="d2">Multi-model VCTB refers to a conceptual framework or methodology employed in analyzing data across different models.&lt;SEP&gt;Multi-model VCTB refers to an organized method for data presentation that connects with the analyzed image attributes.</data>
+      <data key="d3">chunk-4b035638568b88fec40a9896d0d89cc4&lt;SEP&gt;chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145600</data>
+      <data key="d6" />
+    </node>
+    <node id="Text Encoder">
+      <data key="d0">Text Encoder</data>
+      <data key="d1">method</data>
+      <data key="d2">Text Encoder is a method used for processing or transforming text into a format suitable for analysis or modeling.</data>
+      <data key="d3">chunk-4b035638568b88fec40a9896d0d89cc4</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145501</data>
+      <data key="d6" />
+    </node>
+    <node id="Data Tables">
+      <data key="d0">Data Tables</data>
+      <data key="d1">other</data>
+      <data key="d2">Data Tables are structured representations of data that summarize and organize experimental results.&lt;SEP&gt;Data tables are mentioned as part of the context surrounding the diagram, suggesting structured analytical representation.</data>
+      <data key="d3">chunk-4b035638568b88fec40a9896d0d89cc4&lt;SEP&gt;chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Experimental Results">
+      <data key="d0">Experimental Results</data>
+      <data key="d1">data</data>
+      <data key="d2">Experimental Results refer to the findings obtained from the research or experiments conducted by VCII and analyzed using various methods.</data>
+      <data key="d3">chunk-4b035638568b88fec40a9896d0d89cc4</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145501</data>
+      <data key="d6" />
+    </node>
+    <node id="experimental data">
+      <data key="d0">experimental data</data>
+      <data key="d3">chunk-4b035638568b88fec40a9896d0d89cc4</data>
+      <data key="d2">The experimental data is summarized and represented in Data Tables for better clarity and understanding of the results.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145510</data>
+      <data key="d6" />
+    </node>
+    <node id="experimental results">
+      <data key="d0">experimental results</data>
+      <data key="d3">chunk-4b035638568b88fec40a9896d0d89cc4</data>
+      <data key="d2">Graph is used to visually represent experimental results for analysis and interpretation.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145510</data>
+      <data key="d6" />
+    </node>
+    <node id="Multi-modal Content Parsing Framework Diagram (image)">
+      <data key="d0">Multi-modal Content Parsing Framework Diagram (image)</data>
+      <data key="d1">image</data>
+      <data key="d2">This diagram visually represents the workflow of a multi-modal content parsing and processing system. It shows the transition from structured content extraction to complex entity and relation processing using multi-modal technologies, linking directly to experimental methodologies discussed in surrounding content.</data>
+      <data key="d3">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145557</data>
+    </node>
+    <node id="Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)">
+      <data key="d0">Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)</data>
+      <data key="d1">image</data>
+      <data key="d2">The image shows a diagram representing multi-modal knowledge grounding and a knowledge graph across documents. It visually illustrates how nodes and data entities are interconnected, which relates to the experimental context of data and results discussed in the surrounding content.</data>
+      <data key="d3">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145557</data>
+    </node>
+    <node id="Abstract Layered Structure (image)">
+      <data key="d0">Abstract Layered Structure (image)</data>
+      <data key="d1">image</data>
+      <data key="d2">This abstract image depicts several layered objects resembling sheets, likely representing conceptual ideas of data layers or database structures. The visual ties into discussions about vector databases and their relevance to AI frameworks, reflecting the surrounding text's focus on data systems and architectures.</data>
+      <data key="d3">chunk-9f2e7c302810b755514d5292473409b2</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145557</data>
+    </node>
+    <node id="stack_of_documents_image (image)">
+      <data key="d0">stack_of_documents_image (image)</data>
+      <data key="d1">image</data>
+      <data key="d2">The image shows a stack of papers with a top sheet that is light blue, suggesting documentation or research context, relevant to discussions on experimental results and data tables.</data>
+      <data key="d3">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145557</data>
+    </node>
+    <node id="Visual Representation of Data Layers (image)">
+      <data key="d0">Visual Representation of Data Layers (image)</data>
+      <data key="d1">image</data>
+      <data key="d2">The image is a minimalistic representation of layered data or documents, likely symbolizing organized information or schematic processes. It ties into the thematic context of structured data analysis and the extraction processes mentioned in the surrounding content.</data>
+      <data key="d3">chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145557</data>
+    </node>
+    <node id="Cyclical Diagram of Analytical Process (image)">
+      <data key="d0">Cyclical Diagram of Analytical Process (image)</data>
+      <data key="d1">image</data>
+      <data key="d2">The image is a grayscale diagram showing an interconnected, cyclical system relevant to experimental data analysis. It visually represents the process or flow of analyzing data in alignment with contextual information about experimental results and data tables.</data>
+      <data key="d3">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145557</data>
+    </node>
+    <node id="Thumbs-Up Silhouette (image)">
+      <data key="d0">Thumbs-Up Silhouette (image)</data>
+      <data key="d1">image</data>
+      <data key="d2">A pixelated black and white silhouette resembling a thumbs-up gesture, serving as an icon of approval or affirmation. It contrasts with a white background and complements the positive context of discussing experimental results.</data>
+      <data key="d3">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145557</data>
+    </node>
+    <node id="Graph-Based Retrieval Diagram (image)">
+      <data key="d0">Graph-Based Retrieval Diagram (image)</data>
+      <data key="d1">image</data>
+      <data key="d2">Diagram depicting a network of colored nodes connected by lines, representing a graph-based retrieval system. It visualizes abstract data interactions, likely relating to experimental results discussed in the surrounding context involving concepts like VCTB and VCII.</data>
+      <data key="d3">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145557</data>
+    </node>
+    <node id="Vertical Block Diagram with Text (image)">
+      <data key="d0">Vertical Block Diagram with Text (image)</data>
+      <data key="d1">image</data>
+      <data key="d2">The image features a vertical sequence of four squares with the text 'Retrieved Info' beside them. It likely represents data points or informational categories, relevant to discussions around data extraction and analysis in the surrounding content.</data>
+      <data key="d3">chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145557</data>
+    </node>
+    <node id="Stack of White Paper Sheets (image)">
+      <data key="d0">Stack of White Paper Sheets (image)</data>
+      <data key="d1">image</data>
+      <data key="d2">This image features a stack of white paper sheets, symbolizing organization and data presentation. In the context of embedding-based retrieval and experimental results, it represents structured information or documentation in analytical processes.</data>
+      <data key="d3">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145557</data>
+    </node>
+    <node id="Abstract Visualization of Data Interactions (image)">
+      <data key="d0">Abstract Visualization of Data Interactions (image)</data>
+      <data key="d1">image</data>
+      <data key="d2">An abstract and blurred image possibly representing data interactions or a conceptual visualization related to technological discussions about experimental results. Despite the lack of clear detail, it might symbolize the complexity and interconnection within scientific data analyses.</data>
+      <data key="d3">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145557</data>
+    </node>
+    <node id="Experimental Results Header (header)">
+      <data key="d0">Experimental Results Header (header)</data>
+      <data key="d1">header</data>
+      <data key="d2">This header likely categorizes content regarding experimental results and data tables in VCII, facilitating the connection to queries on low/high-level key extraction within multi-model VCTB processes.</data>
+      <data key="d3">chunk-e58d0f43c91e3870d82a4610b6dd1d9a</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145557</data>
+    </node>
+    <node id="Hybrid OCR">
+      <data key="d0">Hybrid OCR</data>
+      <data key="d1">method</data>
+      <data key="d2">Hybrid OCR is a method utilized for multi-modal content parsing in the context of image analysis.</data>
+      <data key="d3">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Structured Content List">
+      <data key="d0">Structured Content List</data>
+      <data key="d1">concept</data>
+      <data key="d2">Structured Content List is a categorized compilation of various content types relevant to image and data analysis.</data>
+      <data key="d3">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Image Caption &amp; Metadata Extraction">
+      <data key="d0">Image Caption &amp; Metadata Extraction</data>
+      <data key="d1">method</data>
+      <data key="d2">Image Caption &amp; Metadata Extraction is a method used to retrieve captions and metadata from images.</data>
+      <data key="d3">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="LaTeX Equation Recognition">
+      <data key="d0">LaTeX Equation Recognition</data>
+      <data key="d1">method</data>
+      <data key="d2">LaTeX Equation Recognition involves identifying and processing mathematical equations formatted in LaTeX.</data>
+      <data key="d3">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Table Structure &amp; Content Parsing">
+      <data key="d0">Table Structure &amp; Content Parsing</data>
+      <data key="d1">method</data>
+      <data key="d2">Table Structure &amp; Content Parsing refers to extracting and organizing data from tabular formats.</data>
+      <data key="d3">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Multi-modal Info Processing">
+      <data key="d0">Multi-modal Info Processing</data>
+      <data key="d1">concept</data>
+      <data key="d2">Multi-modal Info Processing encompasses techniques that handle and analyze different types of information from various sources.</data>
+      <data key="d3">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Multi-modal Processors">
+      <data key="d0">Multi-modal Processors</data>
+      <data key="d1">concept</data>
+      <data key="d2">Multi-modal Processors are tools or systems that manage the processing of information across multiple modes of data.</data>
+      <data key="d3">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Textual Multi-modal Info">
+      <data key="d0">Textual Multi-modal Info</data>
+      <data key="d1">concept</data>
+      <data key="d2">Textual Multi-modal Info represents the consolidated information derived from various textual sources.</data>
+      <data key="d3">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Text Entity Info">
+      <data key="d0">Text Entity Info</data>
+      <data key="d1">concept</data>
+      <data key="d2">Text Entity Info involves the details and attributes extracted from textual data.</data>
+      <data key="d3">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Image Path">
+      <data key="d0">Image Path</data>
+      <data key="d1">data</data>
+      <data key="d2">Image Path refers to the location of the image file used for analysis, indicating its storage path in the file system.&lt;SEP&gt;The image path indicates the location of the image file used in the content analysis.&lt;SEP&gt;Image Path refers to the specific location on the file system where the image is stored, providing context for the visual data.&lt;SEP&gt;Image Path specifies the location of the image file being analyzed, providing context for the image content analysis.&lt;SEP&gt;The Image Path indicates the file location of the image being analyzed.&lt;SEP&gt;The Image Path specifies the storage location of the image file related to the content analysis.</data>
+      <data key="d3">chunk-f4fd0174cd9cf82461f10ebc71c916cb&lt;SEP&gt;chunk-f685ba58c250a838b61a0803abbdf5d2&lt;SEP&gt;chunk-a4748cddf83f65b425719cf1e7d31ee5&lt;SEP&gt;chunk-506cf31723152d27c01bd25ab2aac321&lt;SEP&gt;chunk-c0b78b3bff3578dce2c86567648b8430&lt;SEP&gt;chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Papers or Documents">
+      <data key="d0">Papers or Documents</data>
+      <data key="d1">artifact</data>
+      <data key="d2">The image depicts a stack of papers or documents, with a light blue top sheet and white sheets underneath, organized in an orderly fashion.</data>
+      <data key="d3">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Light Blue">
+      <data key="d0">Light Blue</data>
+      <data key="d1">color</data>
+      <data key="d2">Light blue is the color of the top sheet in the stack of documents, contributing to the overall aesthetic of the image.</data>
+      <data key="d3">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="White">
+      <data key="d0">White</data>
+      <data key="d1">color</data>
+      <data key="d2">White describes the color of the sheets beneath the top document, creating a subtle contrast in the stack.</data>
+      <data key="d3">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Soft and Diffuse Lighting">
+      <data key="d0">Soft and Diffuse Lighting</data>
+      <data key="d1">naturalobject</data>
+      <data key="d2">Soft and diffuse lighting describes the illumination in the image, which enhances the minimalistic and clean aesthetic.</data>
+      <data key="d3">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Visual Analysis">
+      <data key="d0">Visual Analysis</data>
+      <data key="d1">concept</data>
+      <data key="d2">Visual Analysis pertains to the examination and interpretation of the imagery, focusing on abstract representation and thematic elements.&lt;SEP&gt;Visual Analysis refers to the examination and interpretation of visual information in the provided image.&lt;SEP&gt;Visual Analysis involves assessing the visual elements and attributes of an image or series of images.&lt;SEP&gt;Visual Analysis is the process of interpreting visual elements within an image to extract meaningful insights.&lt;SEP&gt;Visual analysis involves examining the abstract representation for possible interpretations regarding the complex dataset.</data>
+      <data key="d3">chunk-1a3321614d5dc23d8ba3872c2920e72a&lt;SEP&gt;chunk-9f2e7c302810b755514d5292473409b2&lt;SEP&gt;chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b&lt;SEP&gt;chunk-c0b78b3bff3578dce2c86567648b8430&lt;SEP&gt;chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Black and White Abstract Shape">
+      <data key="d0">Black and White Abstract Shape</data>
+      <data key="d1">artifact</data>
+      <data key="d2">Black and White Abstract Shape is a visual representation that likely resembles a human hand giving a thumbs-up gesture in a minimalist style.</data>
+      <data key="d3">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Human Hand">
+      <data key="d0">Human Hand</data>
+      <data key="d1">naturalobject</data>
+      <data key="d2">The Human Hand is a part of the abstract shape depicted in the image, symbolizing approval or positivity.</data>
+      <data key="d3">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145597</data>
+      <data key="d6" />
+    </node>
+    <node id="Thumbs-Up Gesture">
+      <data key="d0">Thumbs-Up Gesture</data>
+      <data key="d1">concept</data>
+      <data key="d2">Thumbs-Up Gesture is a commonly recognized sign that symbolizes approval or affirmation, represented in the black and white abstract shape.</data>
+      <data key="d3">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Captions">
+      <data key="d0">Captions</data>
+      <data key="d1">data</data>
+      <data key="d2">Captions refer to textual descriptions associated with an image, although none were provided in this instance.</data>
+      <data key="d3">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Footnotes">
+      <data key="d0">Footnotes</data>
+      <data key="d1">data</data>
+      <data key="d2">Footnotes are additional notes or references related to the image content, which were absent in this case.</data>
+      <data key="d3">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Vector Database">
+      <data key="d0">Vector Database</data>
+      <data key="d1">concept</data>
+      <data key="d2">The Vector Database is represented in the image and linked to the ideas of organization and data layering in AI and information systems.</data>
+      <data key="d3">chunk-9f2e7c302810b755514d5292473409b2</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Layered Information System">
+      <data key="d0">Layered Information System</data>
+      <data key="d1">concept</data>
+      <data key="d2">Layered Information System indicates complexity and depth and is inferred from the structure of the image suggesting stratification of data.</data>
+      <data key="d3">chunk-9f2e7c302810b755514d5292473409b2</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Image">
+      <data key="d0">Image</data>
+      <data key="d1">artifact</data>
+      <data key="d2">The image is an abstract representation with conceptual visual elements related to databases and information systems.&lt;SEP&gt;Image is the visual object being analyzed, featuring a design with connected squares against a white background.</data>
+      <data key="d3">chunk-9f2e7c302810b755514d5292473409b2&lt;SEP&gt;chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Multi-modal Knowledge Grounding">
+      <data key="d0">Multi-modal Knowledge Grounding</data>
+      <data key="d1">concept</data>
+      <data key="d2">Multi-modal Knowledge Grounding refers to a method of integrating various types of knowledge sources and modalities to enhance understanding and insights.</data>
+      <data key="d3">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="KG over All Documents">
+      <data key="d0">KG over All Documents</data>
+      <data key="d1">concept</data>
+      <data key="d2">KG over All Documents represents a framework for organizing and analyzing knowledge from multiple documents to produce a comprehensive knowledge graph.</data>
+      <data key="d3">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Beekeeper">
+      <data key="d0">Beekeeper</data>
+      <data key="d1">concept</data>
+      <data key="d2">Beekeeper is a specific role or entity type depicted within the knowledge graph, illustrating connections and observations within the framework.</data>
+      <data key="d3">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Observe">
+      <data key="d0">Observe</data>
+      <data key="d1">concept</data>
+      <data key="d2">Observe is a concept linked to the act of watching or monitoring within the context of the knowledge grounding framework.</data>
+      <data key="d3">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Parent Node">
+      <data key="d0">Parent Node</data>
+      <data key="d1">concept</data>
+      <data key="d2">Parent Node is a central concept within the second network, representing a larger node that categorizes and organizes smaller connected nodes.</data>
+      <data key="d3">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Child Nodes">
+      <data key="d0">Child Nodes</data>
+      <data key="d1">concept</data>
+      <data key="d2">Child Nodes are smaller nodes linked to a Parent Node, signifying their relationship within a hierarchical structure of the knowledge graph.</data>
+      <data key="d3">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Merged Node">
+      <data key="d0">Merged Node</data>
+      <data key="d1">concept</data>
+      <data key="d2">Merged Node is a central node depicted in the right section of the knowledge representation, indicating a significant consolidation of related concepts.</data>
+      <data key="d3">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Embedding-Based Retrieval">
+      <data key="d0">Embedding-Based Retrieval</data>
+      <data key="d1">method</data>
+      <data key="d2">Embedding-Based Retrieval refers to a technique used in data analysis and machine learning to enhance information retrieval processes.</data>
+      <data key="d3">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="White Sheets of Paper">
+      <data key="d0">White Sheets of Paper</data>
+      <data key="d1">artifact</data>
+      <data key="d2">White sheets of paper are used as a medium in the image, depicted as neatly stacked without any visible markings.</data>
+      <data key="d3">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Soft Lighting">
+      <data key="d0">Soft Lighting</data>
+      <data key="d1">naturalobject</data>
+      <data key="d2">Soft Lighting describes the diffused light source that created minimal shadows in the image, enhancing its visual appeal.&lt;SEP&gt;Soft lighting in the image enhances the visual quality, creating depth and highlighting the features of the stacked paper.</data>
+      <data key="d3">chunk-21f47785f628a7fcbb50fe15e45f6c40&lt;SEP&gt;chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Neutral Background">
+      <data key="d0">Neutral Background</data>
+      <data key="d1">concept</data>
+      <data key="d2">The neutral white background ensures the focus remains on the white sheets of paper, symbolizing simplicity and clarity in presentation.</data>
+      <data key="d3">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Data Collection">
+      <data key="d0">Data Collection</data>
+      <data key="d1">concept</data>
+      <data key="d2">Data Collection refers to the process of gathering information for analysis, potentially symbolized by the visuals in the image.</data>
+      <data key="d3">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Reporting Methods">
+      <data key="d0">Reporting Methods</data>
+      <data key="d1">concept</data>
+      <data key="d2">Reporting Methods encompass the various techniques used to present analyzed data, potentially linked to the simple and clear nature of the image's composition.</data>
+      <data key="d3">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Complex Dataset">
+      <data key="d0">Complex Dataset</data>
+      <data key="d1">concept</data>
+      <data key="d2">The complex dataset is visually represented in an abstract form, indicating intricate interactions between various elements.</data>
+      <data key="d3">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Abstract Representation">
+      <data key="d0">Abstract Representation</data>
+      <data key="d1">concept</data>
+      <data key="d2">The abstract representation refers to a heavily blurred graphic that focuses on conceptual interpretation rather than specific detail.</data>
+      <data key="d3">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Machinery">
+      <data key="d0">Machinery</data>
+      <data key="d1">concept</data>
+      <data key="d2">Machinery may be implied through the indiscernible forms in the image, representing equipment or components of a technological context.</data>
+      <data key="d3">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145598</data>
+      <data key="d6" />
+    </node>
+    <node id="Blurry Graphic">
+      <data key="d0">Blurry Graphic</data>
+      <data key="d1">content</data>
+      <data key="d2">The blurry graphic is characterized by a lack of clarity and distinct detail, making specific identification challenging.</data>
+      <data key="d3">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Indiscernible Forms">
+      <data key="d0">Indiscernible Forms</data>
+      <data key="d1">concept</data>
+      <data key="d2">Indiscernible forms refer to shapes within the image that are difficult to identify, possibly representing machinery or equipment.</data>
+      <data key="d3">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Cyclical Diagram">
+      <data key="d0">Cyclical Diagram</data>
+      <data key="d1">other</data>
+      <data key="d2">The cyclical diagram or flowchart illustrates interconnected relationships among multiple elements.</data>
+      <data key="d3">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Grayscale Colors">
+      <data key="d0">Grayscale Colors</data>
+      <data key="d1">other</data>
+      <data key="d2">Grayscale colors are used predominantly in the diagram, adding clarity to the visual representation.</data>
+      <data key="d3">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Technical Theme">
+      <data key="d0">Technical Theme</data>
+      <data key="d1">concept</data>
+      <data key="d2">The technical theme suggests that the diagram is related to data or process modeling.</data>
+      <data key="d3">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Analytical Process">
+      <data key="d0">Analytical Process</data>
+      <data key="d1">concept</data>
+      <data key="d2">The analytical process refers to the systematic analysis represented in the diagram, relevant to data queries and tables.</data>
+      <data key="d3">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Graph-Based Retrieval">
+      <data key="d0">Graph-Based Retrieval</data>
+      <data key="d1">concept</data>
+      <data key="d2">Graph-Based Retrieval is a method for retrieving information by analyzing relationships in a graph or network structure.</data>
+      <data key="d3">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Diagram">
+      <data key="d0">Diagram</data>
+      <data key="d1">artifact</data>
+      <data key="d2">The diagram is a visual representation of a network or graph, showcasing nodes and connections that indicate relationships and interactions.</data>
+      <data key="d3">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Nodes">
+      <data key="d0">Nodes</data>
+      <data key="d1">concept</data>
+      <data key="d2">Nodes are individual elements in a graph, represented by colored circles, which signify different categories or types within the network.</data>
+      <data key="d3">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Lines">
+      <data key="d0">Lines</data>
+      <data key="d1">concept</data>
+      <data key="d2">Lines are the connections or edges between nodes in the diagram, illustrating the relationships or interactions among the nodes.</data>
+      <data key="d3">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Multi-Model VCTB">
+      <data key="d0">Multi-Model VCTB</data>
+      <data key="d1">concept</data>
+      <data key="d2">Multi-Model VCTB is a concept related to the visualization and retrieval processes in experimental data, as suggested by its mention in the context.</data>
+      <data key="d3">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Caption">
+      <data key="d0">Caption</data>
+      <data key="d1">data</data>
+      <data key="d2">The Caption provides a brief description or title for the image, which in this case is "Graph-based Retrieval."</data>
+      <data key="d3">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Color Palette">
+      <data key="d0">Color Palette</data>
+      <data key="d1">concept</data>
+      <data key="d2">The Color Palette refers to the selection of colors used in the diagram to represent different nodes.</data>
+      <data key="d3">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Visual Style">
+      <data key="d0">Visual Style</data>
+      <data key="d1">concept</data>
+      <data key="d2">The Visual Style describes the aesthetic and design approach of the diagram, emphasizing minimalism and structural focus.</data>
+      <data key="d3">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Connected Squares">
+      <data key="d0">Connected Squares</data>
+      <data key="d1">artifact</data>
+      <data key="d2">Connected Squares are part of the image, displayed as a vertical column of four squares filled with off-white color, possibly representing data or information blocks.</data>
+      <data key="d3">chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Data Points">
+      <data key="d0">Data Points</data>
+      <data key="d1">concept</data>
+      <data key="d2">Data Points refer to individual data units that are potentially represented by the connected squares in the image.</data>
+      <data key="d3">chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Tidy Arrangement">
+      <data key="d0">Tidy Arrangement</data>
+      <data key="d1">concept</data>
+      <data key="d2">Tidy Arrangement indicates the organized layout of visual elements in the image, enhancing clarity and simplicity.</data>
+      <data key="d3">chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Header Content">
+      <data key="d0">Header Content</data>
+      <data key="d1">content</data>
+      <data key="d2">Header Content is a structural component used for categorization in documents, though it lacks explicit text in this case.</data>
+      <data key="d3">chunk-e58d0f43c91e3870d82a4610b6dd1d9a</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="VCTB">
+      <data key="d0">VCTB</data>
+      <data key="d1">method</data>
+      <data key="d2">VCTB is another specific methodology referenced in the context of experiments and data extraction techniques.</data>
+      <data key="d3">chunk-e58d0f43c91e3870d82a4610b6dd1d9a</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Stack of Papers">
+      <data key="d0">Stack of Papers</data>
+      <data key="d1">artifact</data>
+      <data key="d2">The Stack of Papers is a collection of thin rectangular objects arranged in a staggered manner, likely representing documents or sheets.</data>
+      <data key="d3">chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145599</data>
+      <data key="d6" />
+    </node>
+    <node id="Query High/Low-level Keys Extraction">
+      <data key="d0">Query High/Low-level Keys Extraction</data>
+      <data key="d1">concept</data>
+      <data key="d2">Query High/Low-level Keys Extraction relates to the thematic concepts present in the context of the visual data.</data>
+      <data key="d3">chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145600</data>
+      <data key="d6" />
+    </node>
+    <node id="Image Content Analysis">
+      <data key="d0">Image Content Analysis</data>
+      <data key="d1">concept</data>
+      <data key="d2">Image Content Analysis is the process of assessing and interpreting images with respect to their visual and conceptual elements. This multifaceted approach emphasizes the examination of visual information within images, encompassing various aspects such as their visual attributes, themes, characteristics, and meanings.
+
+The process involves extracting information from images, which can include analyzing visual data and descriptions tied to the images. Through this analysis, Image Content Analysis seeks to provide insights into the imagery, focusing on the documentation and organization of visual elements. It aims to evaluate and describe what is depicted in the images, building an understanding of their significance and representation.
+
+Overall, Image Content Analysis is essential for unlocking the information contained within visual content, facilitating deeper interpretations and understandings of images in various contexts.</data>
+      <data key="d3">chunk-f4fd0174cd9cf82461f10ebc71c916cb&lt;SEP&gt;chunk-1a3321614d5dc23d8ba3872c2920e72a&lt;SEP&gt;chunk-f685ba58c250a838b61a0803abbdf5d2&lt;SEP&gt;chunk-9f2e7c302810b755514d5292473409b2&lt;SEP&gt;chunk-21f47785f628a7fcbb50fe15e45f6c40&lt;SEP&gt;chunk-506cf31723152d27c01bd25ab2aac321&lt;SEP&gt;chunk-c0b78b3bff3578dce2c86567648b8430&lt;SEP&gt;chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d4">rag_anything_framework_tiny.png</data>
+      <data key="d5">1768145600</data>
+      <data key="d6" />
+    </node>
+    <edge source="Graph" target="experimental results">
+      <data key="d7">1.0</data>
+      <data key="d8">Graph is used to visually represent experimental results for analysis and interpretation.</data>
+      <data key="d9">analysis,data representation</data>
+      <data key="d10">chunk-4b035638568b88fec40a9896d0d89cc4</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145510</data>
+      <data key="d13" />
+    </edge>
+    <edge source="VCII" target="VGB">
+      <data key="d7">1.0</data>
+      <data key="d8">VCII and VGB are likely to be associated in the context of handling all documents related to the experimental data.</data>
+      <data key="d9">collaboration,organizational relationship</data>
+      <data key="d10">chunk-4b035638568b88fec40a9896d0d89cc4</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145510</data>
+      <data key="d13" />
+    </edge>
+    <edge source="VCII" target="Experimental Results">
+      <data key="d7">1.0</data>
+      <data key="d8">VCII is the organization responsible for conducting research that led to the Experimental Results being analyzed.</data>
+      <data key="d9">findings,research organization</data>
+      <data key="d10">chunk-4b035638568b88fec40a9896d0d89cc4</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145510</data>
+      <data key="d13" />
+    </edge>
+    <edge source="VCII" target="Diagram">
+      <data key="d7">1.0</data>
+      <data key="d8">The diagram visually represents connections relevant to the VCII concept.</data>
+      <data key="d9">concept connection,visual representation</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145613</data>
+      <data key="d13" />
+    </edge>
+    <edge source="VCII" target="Graph-Based Retrieval Diagram (image)">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity VCII belongs to Graph-Based Retrieval Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145615</data>
+      <data key="d13" />
+    </edge>
+    <edge source="VGB" target="Diagram">
+      <data key="d7">1.0</data>
+      <data key="d8">The diagram likely includes elements that relate to the VGB concept within its structure.</data>
+      <data key="d9">graphical representation,related concept</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145614</data>
+      <data key="d13" />
+    </edge>
+    <edge source="VGB" target="Graph-Based Retrieval Diagram (image)">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity VGB belongs to Graph-Based Retrieval Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145615</data>
+      <data key="d13" />
+    </edge>
+    <edge source="VGB" target="Header Content">
+      <data key="d7">1.0</data>
+      <data key="d8">The Header Content is associated with VGB, suggesting its role in organizing information related to that methodology.</data>
+      <data key="d9">document structure,organization</data>
+      <data key="d10">chunk-e58d0f43c91e3870d82a4610b6dd1d9a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145617</data>
+      <data key="d13" />
+    </edge>
+    <edge source="VGB" target="Experimental Results Header (header)">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity VGB belongs to Experimental Results Header (header)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-e58d0f43c91e3870d82a4610b6dd1d9a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145618</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-model VCTB" target="Text Encoder">
+      <data key="d7">1.0</data>
+      <data key="d8">Multi-model VCTB utilizes the Text Encoder for transforming text data as part of the analysis process.</data>
+      <data key="d9">data processing,methodology</data>
+      <data key="d10">chunk-4b035638568b88fec40a9896d0d89cc4</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145510</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-model VCTB" target="Stack of Papers">
+      <data key="d7">1.0</data>
+      <data key="d8">The Stack of Papers may represent an organized method related to the Multi-model VCTB.</data>
+      <data key="d9">data organization,method representation</data>
+      <data key="d10">chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145618</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-model VCTB" target="Query High/Low-level Keys Extraction">
+      <data key="d7">1.0</data>
+      <data key="d8">The Query High/Low-level Keys Extraction connects with and is aligned to the themes of Multi-model VCTB.</data>
+      <data key="d9">concept alignment,thematic connection</data>
+      <data key="d10">chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145618</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-model VCTB" target="Visual Representation of Data Layers (image)">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Multi-model VCTB belongs to Visual Representation of Data Layers (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145620</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Data Tables" target="experimental data">
+      <data key="d7">1.0</data>
+      <data key="d8">The experimental data is summarized and represented in Data Tables for better clarity and understanding of the results.</data>
+      <data key="d9">analysis,data summary</data>
+      <data key="d10">chunk-4b035638568b88fec40a9896d0d89cc4</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145510</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Data Tables" target="Cyclical Diagram">
+      <data key="d7">1.0</data>
+      <data key="d8">The cyclical diagram's depiction is related to the context of data tables used in the analytical framework.</data>
+      <data key="d9">analytical framework,contextual relevance</data>
+      <data key="d10">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145612</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Data Tables" target="Cyclical Diagram of Analytical Process (image)">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Data Tables belongs to Cyclical Diagram of Analytical Process (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145613</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Content Parsing Framework Diagram (image)" target="Hybrid OCR">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Hybrid OCR belongs to Multi-modal Content Parsing Framework Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145601</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Content Parsing Framework Diagram (image)" target="Structured Content List">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Structured Content List belongs to Multi-modal Content Parsing Framework Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145601</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Content Parsing Framework Diagram (image)" target="Image Caption &amp; Metadata Extraction">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Caption &amp; Metadata Extraction belongs to Multi-modal Content Parsing Framework Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145602</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Content Parsing Framework Diagram (image)" target="LaTeX Equation Recognition">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity LaTeX Equation Recognition belongs to Multi-modal Content Parsing Framework Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145602</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Content Parsing Framework Diagram (image)" target="Image Content Analysis">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Content Analysis belongs to Multi-modal Content Parsing Framework Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145603</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Content Parsing Framework Diagram (image)" target="Table Structure &amp; Content Parsing">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Table Structure &amp; Content Parsing belongs to Multi-modal Content Parsing Framework Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145603</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Content Parsing Framework Diagram (image)" target="Multi-modal Info Processing">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Multi-modal Info Processing belongs to Multi-modal Content Parsing Framework Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145603</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Content Parsing Framework Diagram (image)" target="Multi-modal Processors">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Multi-modal Processors belongs to Multi-modal Content Parsing Framework Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145604</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Content Parsing Framework Diagram (image)" target="Textual Multi-modal Info">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Textual Multi-modal Info belongs to Multi-modal Content Parsing Framework Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145604</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Content Parsing Framework Diagram (image)" target="Text Entity Info">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Text Entity Info belongs to Multi-modal Content Parsing Framework Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145604</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Content Parsing Framework Diagram (image)" target="Image Path">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Path belongs to Multi-modal Content Parsing Framework Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145605</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)" target="KG over All Documents">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity KG over All Documents belongs to Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145607</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)" target="Beekeeper">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Beekeeper belongs to Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145607</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)" target="Multi-modal Knowledge Grounding">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Multi-modal Knowledge Grounding belongs to Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145608</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)" target="Observe">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Observe belongs to Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145608</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)" target="Parent Node">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Parent Node belongs to Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145608</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)" target="Child Nodes">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Child Nodes belongs to Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145609</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)" target="Merged Node">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Merged Node belongs to Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145609</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Abstract Layered Structure (image)" target="Vector Database">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Vector Database belongs to Abstract Layered Structure (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-9f2e7c302810b755514d5292473409b2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145606</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Abstract Layered Structure (image)" target="Image Content Analysis">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Content Analysis belongs to Abstract Layered Structure (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-9f2e7c302810b755514d5292473409b2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145607</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Abstract Layered Structure (image)" target="Visual Analysis">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Visual Analysis belongs to Abstract Layered Structure (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-9f2e7c302810b755514d5292473409b2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145607</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Abstract Layered Structure (image)" target="Layered Information System">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Layered Information System belongs to Abstract Layered Structure (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-9f2e7c302810b755514d5292473409b2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145608</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Abstract Layered Structure (image)" target="Image">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image belongs to Abstract Layered Structure (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-9f2e7c302810b755514d5292473409b2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145608</data>
+      <data key="d13" />
+    </edge>
+    <edge source="stack_of_documents_image (image)" target="Image Content Analysis">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Content Analysis belongs to stack_of_documents_image (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145604</data>
+      <data key="d13" />
+    </edge>
+    <edge source="stack_of_documents_image (image)" target="Light Blue">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Light Blue belongs to stack_of_documents_image (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145604</data>
+      <data key="d13" />
+    </edge>
+    <edge source="stack_of_documents_image (image)" target="White">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity White belongs to stack_of_documents_image (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145605</data>
+      <data key="d13" />
+    </edge>
+    <edge source="stack_of_documents_image (image)" target="Soft and Diffuse Lighting">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Soft and Diffuse Lighting belongs to stack_of_documents_image (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145605</data>
+      <data key="d13" />
+    </edge>
+    <edge source="stack_of_documents_image (image)" target="Papers or Documents">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Papers or Documents belongs to stack_of_documents_image (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145605</data>
+      <data key="d13" />
+    </edge>
+    <edge source="stack_of_documents_image (image)" target="Visual Analysis">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Visual Analysis belongs to stack_of_documents_image (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145606</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Representation of Data Layers (image)" target="Image Content Analysis">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Content Analysis belongs to Visual Representation of Data Layers (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145618</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Representation of Data Layers (image)" target="Stack of Papers">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Stack of Papers belongs to Visual Representation of Data Layers (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145618</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Representation of Data Layers (image)" target="Visual Analysis">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Visual Analysis belongs to Visual Representation of Data Layers (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145618</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Representation of Data Layers (image)" target="Image Path">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Path belongs to Visual Representation of Data Layers (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145619</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Representation of Data Layers (image)" target="Soft Lighting">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Soft Lighting belongs to Visual Representation of Data Layers (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145619</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Representation of Data Layers (image)" target="Query High/Low-level Keys Extraction">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Query High/Low-level Keys Extraction belongs to Visual Representation of Data Layers (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145619</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Cyclical Diagram of Analytical Process (image)" target="Image Path">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Path belongs to Cyclical Diagram of Analytical Process (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145611</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Cyclical Diagram of Analytical Process (image)" target="Grayscale Colors">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Grayscale Colors belongs to Cyclical Diagram of Analytical Process (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145612</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Cyclical Diagram of Analytical Process (image)" target="Technical Theme">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Technical Theme belongs to Cyclical Diagram of Analytical Process (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145612</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Cyclical Diagram of Analytical Process (image)" target="Analytical Process">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Analytical Process belongs to Cyclical Diagram of Analytical Process (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145612</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Cyclical Diagram of Analytical Process (image)" target="Cyclical Diagram">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Cyclical Diagram belongs to Cyclical Diagram of Analytical Process (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145613</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Thumbs-Up Silhouette (image)" target="Black and White Abstract Shape">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Black and White Abstract Shape belongs to Thumbs-Up Silhouette (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145605</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Thumbs-Up Silhouette (image)" target="Human Hand">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Human Hand belongs to Thumbs-Up Silhouette (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145605</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Thumbs-Up Silhouette (image)" target="Thumbs-Up Gesture">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Thumbs-Up Gesture belongs to Thumbs-Up Silhouette (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145606</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Thumbs-Up Silhouette (image)" target="Image Path">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Path belongs to Thumbs-Up Silhouette (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145606</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Thumbs-Up Silhouette (image)" target="Captions">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Captions belongs to Thumbs-Up Silhouette (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145606</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Thumbs-Up Silhouette (image)" target="Image Content Analysis">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Content Analysis belongs to Thumbs-Up Silhouette (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145606</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Thumbs-Up Silhouette (image)" target="Footnotes">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Footnotes belongs to Thumbs-Up Silhouette (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145607</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Graph-Based Retrieval Diagram (image)" target="Image Content Analysis">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Content Analysis belongs to Graph-Based Retrieval Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145613</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Graph-Based Retrieval Diagram (image)" target="Graph-Based Retrieval">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Graph-Based Retrieval belongs to Graph-Based Retrieval Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145613</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Graph-Based Retrieval Diagram (image)" target="Nodes">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Nodes belongs to Graph-Based Retrieval Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145614</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Graph-Based Retrieval Diagram (image)" target="Lines">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Lines belongs to Graph-Based Retrieval Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145614</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Graph-Based Retrieval Diagram (image)" target="Multi-Model VCTB">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Multi-Model VCTB belongs to Graph-Based Retrieval Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145615</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Graph-Based Retrieval Diagram (image)" target="Image Path">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Path belongs to Graph-Based Retrieval Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145615</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Graph-Based Retrieval Diagram (image)" target="Caption">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Caption belongs to Graph-Based Retrieval Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145616</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Graph-Based Retrieval Diagram (image)" target="Color Palette">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Color Palette belongs to Graph-Based Retrieval Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145616</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Graph-Based Retrieval Diagram (image)" target="Visual Style">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Visual Style belongs to Graph-Based Retrieval Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145617</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Graph-Based Retrieval Diagram (image)" target="Diagram">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Diagram belongs to Graph-Based Retrieval Diagram (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145617</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Vertical Block Diagram with Text (image)" target="Image Content Analysis">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Content Analysis belongs to Vertical Block Diagram with Text (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145616</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Vertical Block Diagram with Text (image)" target="Visual Analysis">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Visual Analysis belongs to Vertical Block Diagram with Text (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145616</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Vertical Block Diagram with Text (image)" target="Image Path">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Path belongs to Vertical Block Diagram with Text (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145617</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Vertical Block Diagram with Text (image)" target="Connected Squares">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Connected Squares belongs to Vertical Block Diagram with Text (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145617</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Vertical Block Diagram with Text (image)" target="Data Points">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Data Points belongs to Vertical Block Diagram with Text (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145617</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Vertical Block Diagram with Text (image)" target="Tidy Arrangement">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Tidy Arrangement belongs to Vertical Block Diagram with Text (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145617</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Vertical Block Diagram with Text (image)" target="Image">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image belongs to Vertical Block Diagram with Text (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145618</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Stack of White Paper Sheets (image)" target="Embedding-Based Retrieval">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Embedding-Based Retrieval belongs to Stack of White Paper Sheets (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145608</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Stack of White Paper Sheets (image)" target="White Sheets of Paper">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity White Sheets of Paper belongs to Stack of White Paper Sheets (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145609</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Stack of White Paper Sheets (image)" target="Soft Lighting">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Soft Lighting belongs to Stack of White Paper Sheets (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145609</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Stack of White Paper Sheets (image)" target="Image Content Analysis">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Image Content Analysis belongs to Stack of White Paper Sheets (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145609</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Stack of White Paper Sheets (image)" target="Neutral Background">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Neutral Background belongs to Stack of White Paper Sheets (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145610</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Stack of White Paper Sheets (image)" target="Data Collection">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Data Collection belongs to Stack of White Paper Sheets (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145610</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Stack of White Paper Sheets (image)" target="Reporting Methods">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Reporting Methods belongs to Stack of White Paper Sheets (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145610</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Abstract Visualization of Data Interactions (image)" target="Complex Dataset">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Complex Dataset belongs to Abstract Visualization of Data Interactions (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145610</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Abstract Visualization of Data Interactions (image)" target="Abstract Representation">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Abstract Representation belongs to Abstract Visualization of Data Interactions (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145611</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Abstract Visualization of Data Interactions (image)" target="Machinery">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Machinery belongs to Abstract Visualization of Data Interactions (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145611</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Abstract Visualization of Data Interactions (image)" target="Blurry Graphic">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Blurry Graphic belongs to Abstract Visualization of Data Interactions (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145612</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Abstract Visualization of Data Interactions (image)" target="Visual Analysis">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Visual Analysis belongs to Abstract Visualization of Data Interactions (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145612</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Abstract Visualization of Data Interactions (image)" target="Indiscernible Forms">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Indiscernible Forms belongs to Abstract Visualization of Data Interactions (image)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145612</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Experimental Results Header (header)" target="Header Content">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity Header Content belongs to Experimental Results Header (header)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-e58d0f43c91e3870d82a4610b6dd1d9a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145617</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Experimental Results Header (header)" target="VCTB">
+      <data key="d7">10.0</data>
+      <data key="d8">Entity VCTB belongs to Experimental Results Header (header)</data>
+      <data key="d9">belongs_to,contained_in,part_of</data>
+      <data key="d10">chunk-e58d0f43c91e3870d82a4610b6dd1d9a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145618</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hybrid OCR" target="Image Content Analysis">
+      <data key="d7">1.0</data>
+      <data key="d8">Image Content Analysis employs Hybrid OCR as a technique for extracting information from images.</data>
+      <data key="d9">image processing,technique</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145600</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Structured Content List" target="Image Caption &amp; Metadata Extraction">
+      <data key="d7">1.0</data>
+      <data key="d8">Image Caption &amp; Metadata Extraction is included in the Structured Content List as a type of method for handling image data.</data>
+      <data key="d9">method categorization,structured data</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145600</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Structured Content List" target="LaTeX Equation Recognition">
+      <data key="d7">1.0</data>
+      <data key="d8">LaTeX Equation Recognition is another method featured in the Structured Content List.</data>
+      <data key="d9">method categorization,structured data</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145601</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Structured Content List" target="Table Structure &amp; Content Parsing">
+      <data key="d7">1.0</data>
+      <data key="d8">Table Structure &amp; Content Parsing is listed as a method within the Structured Content List.</data>
+      <data key="d9">method categorization,structured data</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145601</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Info Processing" target="Multi-modal Processors">
+      <data key="d7">1.0</data>
+      <data key="d8">Multi-modal Info Processing utilizes Multi-modal Processors for the effective management of diverse information types.</data>
+      <data key="d9">information management,processing technique</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145600</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Info Processing" target="Textual Multi-modal Info">
+      <data key="d7">1.0</data>
+      <data key="d8">Multi-modal Info Processing results in the generation of Textual Multi-modal Info through integrated analysis.</data>
+      <data key="d9">data integration,information synthesis</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145601</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Textual Multi-modal Info" target="Text Entity Info">
+      <data key="d7">1.0</data>
+      <data key="d8">Textual Multi-modal Info leads to the extraction of Text Entity Info, detailing the content derived from text.</data>
+      <data key="d9">extraction process,information detailing</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145600</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Image Path" target="Image Content Analysis">
+      <data key="d7">4.0</data>
+      <data key="d8">The Image Content Analysis utilizes the Image Path to reference the source of the analyzed image.&lt;SEP&gt;The Image Content Analysis includes the Image Path as a reference point for locating the visual data being analyzed.&lt;SEP&gt;Image Content Analysis refers to the evaluation of the image located at the specified Image Path.&lt;SEP&gt;The Image Path is associated with the Image Content Analysis, indicating the source of the analyzed image.</data>
+      <data key="d9">content location,content reference,data association,data context,data reference,data source,image analysis,image reference</data>
+      <data key="d10">chunk-f4fd0174cd9cf82461f10ebc71c916cb&lt;SEP&gt;chunk-f685ba58c250a838b61a0803abbdf5d2&lt;SEP&gt;chunk-506cf31723152d27c01bd25ab2aac321&lt;SEP&gt;chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145601</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Papers or Documents" target="Image Content Analysis">
+      <data key="d7">1.0</data>
+      <data key="d8">The process of Image Content Analysis focuses on the visual interpretation of the papers or documents depicted in the image.</data>
+      <data key="d9">documentation,visual examination</data>
+      <data key="d10">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145603</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Papers or Documents" target="Light Blue">
+      <data key="d7">1.0</data>
+      <data key="d8">The light blue color of the top sheet adds visual contrast to the white sheets in the document stack.</data>
+      <data key="d9">color contrast,visual element</data>
+      <data key="d10">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145603</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Papers or Documents" target="White">
+      <data key="d7">1.0</data>
+      <data key="d8">The white sheets beneath the top document create a visual contrast with the light blue sheet above.</data>
+      <data key="d9">color contrast,visual element</data>
+      <data key="d10">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145604</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Papers or Documents" target="Soft and Diffuse Lighting">
+      <data key="d7">1.0</data>
+      <data key="d8">The soft and diffuse lighting enhances the visual perception of the organized stack of papers or documents.</data>
+      <data key="d9">aesthetic enhancement,visual perception</data>
+      <data key="d10">chunk-1a3321614d5dc23d8ba3872c2920e72a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145604</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Analysis" target="Image Content Analysis">
+      <data key="d7">3.0</data>
+      <data key="d8">Image Content Analysis is a component of the broader Visual Analysis process used to interpret the image details.&lt;SEP&gt;Image Content Analysis informs and guides the Visual Analysis of the image's attributes and components.&lt;SEP&gt;Image Content Analysis employs Visual Analysis to interpret the content of images.</data>
+      <data key="d9">data interpretation,interpretation,process relation,technique,visual data,visual examination</data>
+      <data key="d10">chunk-1a3321614d5dc23d8ba3872c2920e72a&lt;SEP&gt;chunk-c0b78b3bff3578dce2c86567648b8430&lt;SEP&gt;chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145604</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Analysis" target="Tidy Arrangement">
+      <data key="d7">1.0</data>
+      <data key="d8">The Tidy Arrangement in the image supports Visual Analysis by prioritizing clarity and simplicity in presentation.</data>
+      <data key="d9">clarity,design principle</data>
+      <data key="d10">chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145615</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Analysis" target="Stack of Papers">
+      <data key="d7">1.0</data>
+      <data key="d8">The Stack of Papers is the subject of the Visual Analysis, focusing on its arrangement and visual characteristics.</data>
+      <data key="d9">analysis focus,document representation</data>
+      <data key="d10">chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145617</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Visual Analysis" target="Soft Lighting">
+      <data key="d7">1.0</data>
+      <data key="d8">Soft Lighting is a characteristic noted during the Visual Analysis, affecting the perception of the image's features.</data>
+      <data key="d9">image characteristic,visual attribute</data>
+      <data key="d10">chunk-a6d7d36c2868a36527c361aa5c52a30c</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145618</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Black and White Abstract Shape" target="Image Content Analysis">
+      <data key="d7">1.0</data>
+      <data key="d8">Image Content Analysis includes the examination of the Black and White Abstract Shape's characteristics and meaning.</data>
+      <data key="d9">evaluation,visual representation</data>
+      <data key="d10">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145604</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Black and White Abstract Shape" target="Thumbs-Up Gesture">
+      <data key="d7">1.0</data>
+      <data key="d8">The Black and White Abstract Shape likely symbolizes the Thumbs-Up Gesture, indicating approval or positivity.</data>
+      <data key="d9">representation,symbolism</data>
+      <data key="d10">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145604</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Black and White Abstract Shape" target="Human Hand">
+      <data key="d7">1.0</data>
+      <data key="d8">The Human Hand is part of the Black and White Abstract Shape, contributing to its overall design and symbolism.</data>
+      <data key="d9">abstract representation,visual element</data>
+      <data key="d10">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145605</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Captions" target="Image Content Analysis">
+      <data key="d7">1.0</data>
+      <data key="d8">Image Content Analysis considers Captions, though none were provided in the analysis.</data>
+      <data key="d9">analysis context,textual description</data>
+      <data key="d10">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145605</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Footnotes" target="Image Content Analysis">
+      <data key="d7">1.0</data>
+      <data key="d8">In the context of Image Content Analysis, Footnotes could provide further context, which are missing in this image.</data>
+      <data key="d9">additional notes,analysis context</data>
+      <data key="d10">chunk-f685ba58c250a838b61a0803abbdf5d2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145605</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Vector Database" target="Layered Information System">
+      <data key="d7">1.0</data>
+      <data key="d8">The Vector Database conceptually correlates with the idea of a Layered Information System, suggesting an organized structure for data.</data>
+      <data key="d9">conceptual correlation,information structure</data>
+      <data key="d10">chunk-9f2e7c302810b755514d5292473409b2</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145606</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Image" target="Image Content Analysis">
+      <data key="d7">1.0</data>
+      <data key="d8">The Image serves as the subject for the Image Content Analysis, which examines its visual elements.</data>
+      <data key="d9">analysis subject,visual examination</data>
+      <data key="d10">chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145615</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Knowledge Grounding" target="KG over All Documents">
+      <data key="d7">1.0</data>
+      <data key="d8">Multi-modal Knowledge Grounding contributes to the comprehensive understanding illustrated in the KG over All Documents concept.</data>
+      <data key="d9">integrative approach,knowledge synthesis</data>
+      <data key="d10">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145606</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Multi-modal Knowledge Grounding" target="Merged Node">
+      <data key="d7">1.0</data>
+      <data key="d8">The Multi-modal Knowledge Grounding framework contributes to the structure and understanding of the Merged Node within the knowledge graph.</data>
+      <data key="d9">conceptual consolidation,relationship structure</data>
+      <data key="d10">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145607</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Beekeeper" target="Observe">
+      <data key="d7">1.0</data>
+      <data key="d8">The concept of Beekeeper is connected to Observe, indicating a relationship where the former involves monitoring or studying.</data>
+      <data key="d9">entity connection,observation</data>
+      <data key="d10">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145606</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Parent Node" target="Child Nodes">
+      <data key="d7">1.0</data>
+      <data key="d8">The Parent Node categorizes and organizes the associated Child Nodes within the knowledge graph framework.</data>
+      <data key="d9">categorization,hierarchical relationship</data>
+      <data key="d10">chunk-6e47b11e7f9bab88c2cb23a98bf80e75</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145607</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Embedding-Based Retrieval" target="Image Content Analysis">
+      <data key="d7">2.0</data>
+      <data key="d8">Image Content Analysis examines images that may relate to processes like Embedding-Based Retrieval in data analysis.&lt;SEP&gt;Embedding-Based Retrieval techniques can be represented and analyzed through Image Content Analysis.</data>
+      <data key="d9">data analysis,data representation,information processing,method application</data>
+      <data key="d10">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145608</data>
+      <data key="d13" />
+    </edge>
+    <edge source="White Sheets of Paper" target="Soft Lighting">
+      <data key="d7">1.0</data>
+      <data key="d8">The presence of soft lighting creates a visually appealing presentation of the white sheets of paper.</data>
+      <data key="d9">presentation,visual enhancement</data>
+      <data key="d10">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145608</data>
+      <data key="d13" />
+    </edge>
+    <edge source="White Sheets of Paper" target="Neutral Background">
+      <data key="d7">1.0</data>
+      <data key="d8">The neutral background serves to emphasize the arrangement of the white sheets of paper, enhancing the minimalist aesthetic.</data>
+      <data key="d9">aesthetic presentation,visual focus</data>
+      <data key="d10">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145608</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Data Collection" target="Image Content Analysis">
+      <data key="d7">1.0</data>
+      <data key="d8">Image Content Analysis may represent processes related to Data Collection in analytical or AI-based studies.</data>
+      <data key="d9">analytical processes,information-gathering</data>
+      <data key="d10">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145608</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Reporting Methods" target="Image Content Analysis">
+      <data key="d7">1.0</data>
+      <data key="d8">Image Content Analysis serves as a representation of Reporting Methods in the context of data analysis and presentation.</data>
+      <data key="d9">analytical representation,data presentation</data>
+      <data key="d10">chunk-21f47785f628a7fcbb50fe15e45f6c40</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145608</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Complex Dataset" target="Abstract Representation">
+      <data key="d7">1.0</data>
+      <data key="d8">The abstract representation serves as a visualization for the complex dataset, emphasizing conceptual themes.</data>
+      <data key="d9">conceptual focus,interpretation</data>
+      <data key="d10">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145609</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Complex Dataset" target="Machinery">
+      <data key="d7">1.0</data>
+      <data key="d8">The possible representation of machinery in the abstract visualization relates to the complexities within the dataset.</data>
+      <data key="d9">conceptual link,representation</data>
+      <data key="d10">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145609</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Complex Dataset" target="Indiscernible Forms">
+      <data key="d7">1.0</data>
+      <data key="d8">The indiscernible forms in the image serve as part of the visualization that aims to represent elements within the complex dataset.</data>
+      <data key="d9">abstract representation,visualization</data>
+      <data key="d10">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145610</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Abstract Representation" target="Blurry Graphic">
+      <data key="d7">1.0</data>
+      <data key="d8">The blurry graphic illustrates the abstract representation through an intentional obscurity of details.</data>
+      <data key="d9">artistic choice,visual style</data>
+      <data key="d10">chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145609</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Cyclical Diagram" target="Analytical Process">
+      <data key="d7">1.0</data>
+      <data key="d8">The cyclical diagram serves as a visual representation of the analytical process, demonstrating the flow of components.</data>
+      <data key="d9">data analysis,visual representation</data>
+      <data key="d10">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145611</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Cyclical Diagram" target="Grayscale Colors">
+      <data key="d7">1.0</data>
+      <data key="d8">The use of grayscale colors in the cyclical diagram enhances its clarity and distinguishes segments.</data>
+      <data key="d9">design choice,visual characteristics</data>
+      <data key="d10">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145611</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Cyclical Diagram" target="Technical Theme">
+      <data key="d7">1.0</data>
+      <data key="d8">The cyclical diagram's design reflects a technical theme, indicating its focus on structured analytical concepts.</data>
+      <data key="d9">design intent,subject matter</data>
+      <data key="d10">chunk-a4748cddf83f65b425719cf1e7d31ee5</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145611</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Graph-Based Retrieval" target="Diagram">
+      <data key="d7">1.0</data>
+      <data key="d8">The diagram represents Graph-Based Retrieval by illustrating the structure and relationships among different elements.</data>
+      <data key="d9">information retrieval,visualization</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145612</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Diagram" target="Nodes">
+      <data key="d7">1.0</data>
+      <data key="d8">Nodes are depicted in the diagram as colored circles, indicating various categories or types within the network structure.</data>
+      <data key="d9">network structure,visual representation</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145612</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Diagram" target="Lines">
+      <data key="d7">1.0</data>
+      <data key="d8">Lines in the diagram connect the nodes, representing relationships or interactions between them.</data>
+      <data key="d9">connectivity,relationship indication</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145613</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Diagram" target="Multi-Model VCTB">
+      <data key="d7">1.0</data>
+      <data key="d8">The diagram potentially illustrates the connections or retrieval processes related to the Multi-Model VCTB concept.</data>
+      <data key="d9">conceptual illustration,data retrieval</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145613</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Diagram" target="Caption">
+      <data key="d7">1.0</data>
+      <data key="d8">The Caption serves as a description for the Diagram, summarizing its purpose and content.</data>
+      <data key="d9">description,illustration</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145614</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Diagram" target="Color Palette">
+      <data key="d7">1.0</data>
+      <data key="d8">The Color Palette is utilized in the Diagram to differentiate between various nodes, enhancing visual comprehension.</data>
+      <data key="d9">design element,visualization</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145615</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Diagram" target="Visual Style">
+      <data key="d7">1.0</data>
+      <data key="d8">The Visual Style of the Diagram emphasizes a minimalistic approach that supports the clarity of the structural representation.</data>
+      <data key="d9">aesthetic,design principle</data>
+      <data key="d10">chunk-506cf31723152d27c01bd25ab2aac321</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145615</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Connected Squares" target="Data Points">
+      <data key="d7">1.0</data>
+      <data key="d8">Connected Squares may symbolize Data Points, indicating categorized or extracted information.</data>
+      <data key="d9">representation,visualization</data>
+      <data key="d10">chunk-c0b78b3bff3578dce2c86567648b8430</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145615</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Header Content" target="VCTB">
+      <data key="d7">1.0</data>
+      <data key="d8">The Header Content is also related to VCTB, indicating its function in categorizing information pertinent to this methodology.</data>
+      <data key="d9">document structure,organization</data>
+      <data key="d10">chunk-e58d0f43c91e3870d82a4610b6dd1d9a</data>
+      <data key="d11">rag_anything_framework_tiny.png</data>
+      <data key="d12">1768145617</data>
+      <data key="d13" />
+    </edge>
+  </graph>
+</graphml>

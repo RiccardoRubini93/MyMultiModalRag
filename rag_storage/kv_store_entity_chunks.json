@@ -1,0 +1,83 @@
+{
+  "Graph": {
+    "chunk_ids": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4"
+    ],
+    "count": 1,
+    "create_time": 1768145501,
+    "update_time": 1768145501,
+    "_id": "Graph"
+  },
+  "VCII": {
+    "chunk_ids": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4"
+    ],
+    "count": 1,
+    "create_time": 1768145501,
+    "update_time": 1768145501,
+    "_id": "VCII"
+  },
+  "VGB": {
+    "chunk_ids": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4"
+    ],
+    "count": 1,
+    "create_time": 1768145501,
+    "update_time": 1768145501,
+    "_id": "VGB"
+  },
+  "Multi-model VCTB": {
+    "chunk_ids": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4"
+    ],
+    "count": 1,
+    "create_time": 1768145501,
+    "update_time": 1768145501,
+    "_id": "Multi-model VCTB"
+  },
+  "Text Encoder": {
+    "chunk_ids": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4"
+    ],
+    "count": 1,
+    "create_time": 1768145501,
+    "update_time": 1768145501,
+    "_id": "Text Encoder"
+  },
+  "Data Tables": {
+    "chunk_ids": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4"
+    ],
+    "count": 1,
+    "create_time": 1768145501,
+    "update_time": 1768145501,
+    "_id": "Data Tables"
+  },
+  "Experimental Results": {
+    "chunk_ids": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4"
+    ],
+    "count": 1,
+    "create_time": 1768145501,
+    "update_time": 1768145501,
+    "_id": "Experimental Results"
+  },
+  "experimental data": {
+    "chunk_ids": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4"
+    ],
+    "count": 1,
+    "create_time": 1768145510,
+    "update_time": 1768145510,
+    "_id": "experimental data"
+  },
+  "experimental results": {
+    "chunk_ids": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4"
+    ],
+    "count": 1,
+    "create_time": 1768145510,
+    "update_time": 1768145510,
+    "_id": "experimental results"
+  }
+}

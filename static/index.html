@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RAG-Anything - Multimodal RAG Chat Interface">
+    <title>RAG-Anything Chat</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h1 class="logo">
+                    <span class="logo-icon">📚</span>
+                    RAG-Anything
+                </h1>
+            </div>
+
+            <!-- Upload Area -->
+            <div class="upload-section">
+                <div class="upload-zone" id="upload-zone">
+                    <div class="upload-content">
+                        <span class="upload-icon">📤</span>
+                        <p>Drop files here or click to upload</p>
+                        <span class="upload-hint">PDF, Images, Documents</span>
+                    </div>
+                    <input type="file" id="file-input"
+                        accept=".pdf,.jpg,.jpeg,.png,.bmp,.tiff,.gif,.webp,.doc,.docx,.ppt,.pptx,.txt,.md" hidden>
+                </div>
+                <div class="upload-progress" id="upload-progress" hidden>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <span class="progress-text" id="progress-text">Uploading...</span>
+                </div>
+            </div>
+
+            <!-- Document List -->
+            <div class="documents-section">
+                <h2 class="section-title">
+                    <span>Documents</span>
+                    <button class="refresh-btn" id="refresh-docs" title="Refresh">🔄</button>
+                </h2>
+                <div class="document-list" id="document-list">
+                    <div class="loading-placeholder">
+                        <span class="spinner"></span>
+                        Loading documents...
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <div class="chat-header">
+                <button class="menu-toggle" id="menu-toggle">☰</button>
+                <h2>Chat</h2>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+                <div class="welcome-message">
+                    <div class="welcome-icon">🤖</div>
+                    <h3>Welcome to RAG-Anything</h3>
+                    <p>Upload documents and ask questions about their content. I can understand text, images, tables,
+                        and more!</p>
+                </div>
+            </div>
+
+            <div class="chat-input-container">
+                <form class="chat-form" id="chat-form">
+                    <div class="input-wrapper">
+                        <textarea id="chat-input" placeholder="Ask a question about your documents..." rows="1"
+                            autofocus></textarea>
+                        <button type="submit" class="send-btn" id="send-btn" title="Send">
+                            <span class="send-icon">➤</span>
+                        </button>
+                    </div>
+                </form>
+                <p class="input-hint">Press Enter to send, Shift+Enter for new line</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Document Preview Modal -->
+    <div class="modal" id="preview-modal" hidden>
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Document Preview</h3>
+                <button class="modal-close" id="modal-close">×</button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Preview content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1174 @@
+{
+    "pdf_info": [
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        47,
+                        39,
+                        63,
+                        63
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                47,
+                                39,
+                                63,
+                                63
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        47,
+                                        39,
+                                        63,
+                                        63
+                                    ],
+                                    "type": "text",
+                                    "content": ""
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        72,
+                        40,
+                        305,
+                        261
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                72,
+                                18,
+                                179,
+                                28
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        18,
+                                        179,
+                                        28
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                72,
+                                                18,
+                                                179,
+                                                28
+                                            ],
+                                            "type": "text",
+                                            "content": "Multi-modal Content Parsing"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2,
+                            "angle": 0,
+                            "type": "image_caption"
+                        },
+                        {
+                            "bbox": [
+                                72,
+                                40,
+                                305,
+                                261
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        40,
+                                        305,
+                                        261
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                72,
+                                                40,
+                                                305,
+                                                261
+                                            ],
+                                            "type": "image",
+                                            "image_path": "622a22a3c8f2b446b74e8b2d05dc274c1f6bc6597a29255a95a1bec94f3527f7.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3,
+                            "angle": 0,
+                            "type": "image_body"
+                        },
+                        {
+                            "bbox": [
+                                241,
+                                18,
+                                418,
+                                28
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        241,
+                                        18,
+                                        418,
+                                        28
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                241,
+                                                18,
+                                                418,
+                                                28
+                                            ],
+                                            "type": "text",
+                                            "content": "Graph-based Multi-model Knowledge Grounding"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 4,
+                            "angle": 0,
+                            "type": "image_caption"
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "bbox": [
+                        302,
+                        28,
+                        358,
+                        36
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                302,
+                                28,
+                                358,
+                                36
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        302,
+                                        28,
+                                        358,
+                                        36
+                                    ],
+                                    "type": "text",
+                                    "content": "(each document)"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        312,
+                        57,
+                        468,
+                        175
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                312,
+                                49,
+                                380,
+                                57
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        312,
+                                        49,
+                                        380,
+                                        57
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                312,
+                                                49,
+                                                380,
+                                                57
+                                            ],
+                                            "type": "text",
+                                            "content": "Text Knowledge Grounding"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 6,
+                            "angle": 0,
+                            "type": "image_caption"
+                        },
+                        {
+                            "bbox": [
+                                312,
+                                57,
+                                468,
+                                175
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        312,
+                                        57,
+                                        468,
+                                        175
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                312,
+                                                57,
+                                                468,
+                                                175
+                                            ],
+                                            "type": "image",
+                                            "image_path": "54d409b2aa9db5b090affb9bfcca886a8eacd87ae8c7e93b73e7e84c4f9685d9.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 7,
+                            "angle": 0,
+                            "type": "image_body"
+                        }
+                    ],
+                    "index": 7
+                },
+                {
+                    "bbox": [
+                        383,
+                        38,
+                        418,
+                        47
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                383,
+                                38,
+                                418,
+                                47
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        383,
+                                        38,
+                                        418,
+                                        47
+                                    ],
+                                    "type": "text",
+                                    "content": "edge Graph"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8
+                },
+                {
+                    "bbox": [
+                        361,
+                        193,
+                        384,
+                        200
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                361,
+                                193,
+                                384,
+                                200
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        361,
+                                        193,
+                                        384,
+                                        200
+                                    ],
+                                    "type": "text",
+                                    "content": "for VCII"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        360,
+                        203,
+                        389,
+                        222
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                383,
+                                183,
+                                438,
+                                191
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        383,
+                                        183,
+                                        438,
+                                        191
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                383,
+                                                183,
+                                                438,
+                                                191
+                                            ],
+                                            "type": "text",
+                                            "content": "Vector Database"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 9,
+                            "angle": 0,
+                            "type": "image_caption"
+                        },
+                        {
+                            "bbox": [
+                                360,
+                                203,
+                                389,
+                                222
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        360,
+                                        203,
+                                        389,
+                                        222
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                360,
+                                                203,
+                                                389,
+                                                222
+                                            ],
+                                            "type": "image",
+                                            "image_path": "a5ffbc5235077a2a1cf5399c1c7fe311cbb0d582433f58116a9e85c8edbcb205.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 11,
+                            "angle": 0,
+                            "type": "image_body"
+                        }
+                    ],
+                    "index": 11
+                },
+                {
+                    "bbox": [
+                        428,
+                        199,
+                        461,
+                        212
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                428,
+                                199,
+                                461,
+                                212
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        428,
+                                        199,
+                                        461,
+                                        212
+                                    ],
+                                    "type": "text",
+                                    "content": "VGB over All Documents"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12
+                },
+                {
+                    "bbox": [
+                        407,
+                        214,
+                        414,
+                        239
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                407,
+                                214,
+                                414,
+                                239
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        407,
+                                        214,
+                                        414,
+                                        239
+                                    ],
+                                    "type": "text",
+                                    "content": "#"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 13
+                },
+                {
+                    "bbox": [
+                        351,
+                        231,
+                        394,
+                        237
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                351,
+                                231,
+                                394,
+                                237
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        351,
+                                        231,
+                                        394,
+                                        237
+                                    ],
+                                    "type": "text",
+                                    "content": "Multi-model VCTB"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 14
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        358,
+                        241,
+                        386,
+                        258
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                358,
+                                241,
+                                386,
+                                258
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        358,
+                                        241,
+                                        386,
+                                        258
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                358,
+                                                241,
+                                                386,
+                                                258
+                                            ],
+                                            "type": "image",
+                                            "image_path": "3740bbf980dfcc3bfe88d6bef4266da735dc1a25de6d8c4b9524a2c045db8cee.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 15,
+                            "angle": 0,
+                            "type": "image_body"
+                        }
+                    ],
+                    "index": 15
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        428,
+                        216,
+                        460,
+                        240
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                428,
+                                216,
+                                460,
+                                240
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        428,
+                                        216,
+                                        460,
+                                        240
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                428,
+                                                216,
+                                                460,
+                                                240
+                                            ],
+                                            "type": "image",
+                                            "image_path": "1d75e7827ed33d53e6c477e08b9dc02bd74beb0be97bff9c3a744155aa7e5e02.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 16,
+                            "angle": 0,
+                            "type": "image_body"
+                        }
+                    ],
+                    "index": 16
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        479,
+                        15,
+                        491,
+                        27
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                479,
+                                15,
+                                491,
+                                27
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        479,
+                                        15,
+                                        491,
+                                        27
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                479,
+                                                15,
+                                                491,
+                                                27
+                                            ],
+                                            "type": "image",
+                                            "image_path": "7d6e3994b2d7cbc80e63dc2fdba9c3b862af7493998f4350379aba64d47a091f.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 17,
+                            "angle": 0,
+                            "type": "image_body"
+                        }
+                    ],
+                    "index": 17
+                },
+                {
+                    "bbox": [
+                        492,
+                        18,
+                        515,
+                        28
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                492,
+                                18,
+                                515,
+                                28
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        492,
+                                        18,
+                                        515,
+                                        28
+                                    ],
+                                    "type": "text",
+                                    "content": "Query"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 18
+                },
+                {
+                    "bbox": [
+                        485,
+                        31,
+                        566,
+                        56
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                485,
+                                31,
+                                566,
+                                56
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        485,
+                                        31,
+                                        566,
+                                        56
+                                    ],
+                                    "type": "text",
+                                    "content": "Could you share insights on the experimental results and data tables?"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 19
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        496,
+                        72,
+                        507,
+                        79
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                496,
+                                72,
+                                507,
+                                79
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        496,
+                                        72,
+                                        507,
+                                        79
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                496,
+                                                72,
+                                                507,
+                                                79
+                                            ],
+                                            "type": "image",
+                                            "image_path": "918dc7b8eef5c9d6b50cff9e79cd0074c59a3ac9bb4be0af5200dd318b6949ee.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 20,
+                            "angle": 0,
+                            "type": "image_body"
+                        }
+                    ],
+                    "index": 20
+                },
+                {
+                    "bbox": [
+                        508,
+                        73,
+                        607,
+                        80
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                508,
+                                73,
+                                607,
+                                80
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        508,
+                                        73,
+                                        607,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "Query High/Low-level Keys Extraction"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 21
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        514,
+                        97,
+                        545,
+                        121
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                514,
+                                97,
+                                545,
+                                121
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        514,
+                                        97,
+                                        545,
+                                        121
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                514,
+                                                97,
+                                                545,
+                                                121
+                                            ],
+                                            "type": "image",
+                                            "image_path": "226b71bc642dc0050303588ab6ce4829e5c5359cc674a53530c2b23a07b3df59.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 22,
+                            "angle": 0,
+                            "type": "image_body"
+                        },
+                        {
+                            "bbox": [
+                                501,
+                                122,
+                                559,
+                                129
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        501,
+                                        122,
+                                        559,
+                                        129
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                501,
+                                                122,
+                                                559,
+                                                129
+                                            ],
+                                            "type": "text",
+                                            "content": "Graph-based Retrieval"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 23,
+                            "angle": 0,
+                            "type": "image_caption"
+                        }
+                    ],
+                    "index": 22
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        560,
+                        99,
+                        589,
+                        177
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                560,
+                                99,
+                                589,
+                                177
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        560,
+                                        99,
+                                        589,
+                                        177
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                560,
+                                                99,
+                                                589,
+                                                177
+                                            ],
+                                            "type": "image",
+                                            "image_path": "303611f2c10b84e612836ae41cae78f13058a338e415d7b268c149c73c384708.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 24,
+                            "angle": 0,
+                            "type": "image_body"
+                        }
+                    ],
+                    "index": 24
+                },
+                {
+                    "bbox": [
+                        499,
+                        151,
+                        548,
+                        158
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                499,
+                                151,
+                                548,
+                                158
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        499,
+                                        151,
+                                        548,
+                                        158
+                                    ],
+                                    "type": "text",
+                                    "content": "Text Encoder"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 25
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        514,
+                        171,
+                        539,
+                        189
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                514,
+                                171,
+                                539,
+                                189
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        514,
+                                        171,
+                                        539,
+                                        189
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                514,
+                                                171,
+                                                539,
+                                                189
+                                            ],
+                                            "type": "image",
+                                            "image_path": "e125b52f9803e22e45602babdbf97ad8b27850a6009bb3760484eba974143b00.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 26,
+                            "angle": 0,
+                            "type": "image_body"
+                        },
+                        {
+                            "bbox": [
+                                503,
+                                191,
+                                549,
+                                204
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        503,
+                                        191,
+                                        549,
+                                        204
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                503,
+                                                191,
+                                                549,
+                                                204
+                                            ],
+                                            "type": "text",
+                                            "content": "Embedding-based Retrieval"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 27,
+                            "angle": 0,
+                            "type": "image_caption"
+                        }
+                    ],
+                    "index": 26
+                },
+                {
+                    "bbox": [
+                        567,
+                        236,
+                        599,
+                        243
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                567,
+                                236,
+                                599,
+                                243
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        567,
+                                        236,
+                                        599,
+                                        243
+                                    ],
+                                    "type": "text",
+                                    "content": "Response"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 28
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        601,
+                        233,
+                        618,
+                        244
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                601,
+                                233,
+                                618,
+                                244
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        601,
+                                        233,
+                                        618,
+                                        244
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                601,
+                                                233,
+                                                618,
+                                                244
+                                            ],
+                                            "type": "image",
+                                            "image_path": "da69e590142bfb4c85c8bdc508b665e778f66e27bb600dcc17e85940204317be.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 29,
+                            "angle": 0,
+                            "type": "image_body"
+                        }
+                    ],
+                    "index": 29
+                },
+                {
+                    "bbox": [
+                        529,
+                        245,
+                        619,
+                        262
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                529,
+                                245,
+                                619,
+                                262
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        529,
+                                        245,
+                                        619,
+                                        262
+                                    ],
+                                    "type": "text",
+                                    "content": "Based on the experimental data, the results revealed..."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 30
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        0,
+                        2,
+                        47,
+                        271
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                0,
+                                2,
+                                47,
+                                271
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        0,
+                                        2,
+                                        47,
+                                        271
+                                    ],
+                                    "type": "text",
+                                    "content": ""
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                }
+            ],
+            "page_size": [
+                624,
+                271
+            ],
+            "page_idx": 0
+        }
+    ],
+    "_backend": "hybrid",
+    "_ocr_enable": true,
+    "_vlm_ocr_enable": true,
+    "_version_name": "2.7.1"
+}

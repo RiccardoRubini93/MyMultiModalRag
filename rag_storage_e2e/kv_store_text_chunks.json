@@ -1,0 +1,250 @@
+{
+  "chunk-ef1d39cf636b2ba47dbe016fcfa4fdff": {
+    "content": "\nImage Content Analysis:\nImage Path: /Users/riccardorubini/Devs/AI-platform/RAG-Anything/test_output_e2e/diagram_converted/hybrid_ocr/images/19906a6530aa1a72d1875a22a4d49041095743a8c4b7330fbba5d74ffa50fe87.jpg\nCaptions: Sign-Up Process Flowchart \nFootnotes: None\n\nVisual Analysis: The image is a flowchart titled 'Sign-Up Process Flowchart'. It is comprised of a series of rectangular and circular shapes connected by lines, representing steps and decision points in a process. The top-left corner contains the title written in blue with a larger font size indicating its importance. The flowchart begins at the top right with the word 'START' inside a blue rectangle. A line leads downwards to a white rectangle labeled 'ENTER SIGN-UP DETAILS', and an arrow points down further to another white rectangle labeled 'SUBMIT FORM'. From there, a line extends right to a white rectangular box containing the question 'VALIDATION SUCCESSFUL?'. Two paths emerge here: a line with a circular blue 'YES' leads leftwards to 'CREATE ACCOUNT', which connects upwards to 'SEND WELCOME EMAIL', and then to 'LOG IN TO ACCOUNT'. A line labeled 'NO' extends downwards from the 'VALIDATION SUCCESSFUL?' box to a red circle that represents the end of that path. The line from 'CREATE ACCOUNT' connects back up to 'LOG IN TO ACCOUNT', and subsequently to a blue 'END' rectangle. The entire flowchart uses a consistent color palette of blue, red, and white, applying a minimalistic and clear visual style. The text is uniformly in uppercase, enhancing clarity. The chart is well-spaced, allowing easy comprehension of the relationships between the steps.",
+    "tokens": 378,
+    "full_doc_id": "doc-94e0b66df5d66d352d742569f8e6287b",
+    "chunk_order_index": 0,
+    "file_path": "diagram.webp",
+    "llm_cache_list": [
+      "default:extract:15aede9254f483aa575a826ed3772729",
+      "default:extract:f7248532b02cdc2e3742fe30ae572e9b"
+    ],
+    "is_multimodal": true,
+    "modal_entity_name": "Sign-Up Process Flowchart (image)",
+    "original_type": "image",
+    "page_idx": 0,
+    "create_time": 1768062245,
+    "update_time": 1768062264,
+    "_id": "chunk-ef1d39cf636b2ba47dbe016fcfa4fdff"
+  },
+  "chunk-4b035638568b88fec40a9896d0d89cc4": {
+    "tokens": 63,
+    "content": "(each document) \n\nedge Graph \n\nfor VCII \n\nVGB over All Documents \n\n# \n\nMulti-model VCTB \n\nQuery \n\nCould you share insights on the experimental results and data tables? \n\nQuery High/Low-level Keys Extraction \n\nText Encoder \n\nResponse \n\nBased on the experimental data, the results revealed...",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-c30d6f875eb0503d78831f73cdba39a5",
+    "file_path": "rag_anything_framework_tiny.png",
+    "llm_cache_list": [
+      "default:extract:c7acb18fa244a042a762cc7f9877a594",
+      "default:extract:ee0be3b4f65e004dd7ea5829aa902d67"
+    ],
+    "create_time": 1768062443,
+    "update_time": 1768062454,
+    "_id": "chunk-4b035638568b88fec40a9896d0d89cc4"
+  },
+  "chunk-8df313e512df48355d97fba8b42c4753": {
+    "content": "\nImage Content Analysis:\nImage Path: /Users/riccardorubini/Devs/AI-platform/RAG-Anything/test_output_e2e/rag_anything_framework_tiny/hybrid_ocr/images/622a22a3c8f2b446b74e8b2d05dc274c1f6bc6597a29255a95a1bec94f3527f7.jpg\nCaptions: Multi-modal Content Parsing , Graph-based Multi-model Knowledge Grounding \nFootnotes: None\n\nVisual Analysis: The image is a diagram divided into two main vertical sections, separated by a dashed line. On the left, the section is labeled 'Structured Content List' and contains four horizontal rows, each associated with a specific type of information extraction: 'Hierarchical Text Extraction,' 'Image Caption & Metadata Extraction,' 'LaTeX Equation Recognition,' and 'Table Structure & Content Parsing.' Each row links to different colored rectangular nodes labeled 'Text Info,' 'Image Info,' 'Equation Info,' and 'Table Info,' respectively. These nodes suggest the categorization and processing of different content types. The right section is labeled 'Multi-modal Info Processing' and includes 'Multi-modal Processors' and 'VLM/LLM' in a horizontal flow leading to 'Textual Multi-modal Info.' An arrow points from 'Text Info Processing & Entity & Relation Extraction' towards 'Textual Multi-modal Info,' indicating the integration and synthesis of extracted information. The entire diagram uses a muted pastel color palette with clear lines to guide the viewer through the process, emphasizing methodological knowledge processing.",
+    "tokens": 324,
+    "full_doc_id": "doc-c30d6f875eb0503d78831f73cdba39a5",
+    "chunk_order_index": 1,
+    "file_path": "rag_anything_framework_tiny.png",
+    "llm_cache_list": [
+      "default:extract:57b71ec3a5e5d773b19d7c9d647cfd15",
+      "default:extract:ac98050f3d461e469df6a8da6aec8439"
+    ],
+    "is_multimodal": true,
+    "modal_entity_name": "Multi-modal Content Parsing Diagram (image)",
+    "original_type": "image",
+    "page_idx": 0,
+    "create_time": 1768062502,
+    "update_time": 1768062525,
+    "_id": "chunk-8df313e512df48355d97fba8b42c4753"
+  },
+  "chunk-4e785400b9fad55e4ed311dea28ec559": {
+    "content": "\nImage Content Analysis:\nImage Path: /Users/riccardorubini/Devs/AI-platform/RAG-Anything/test_output_e2e/rag_anything_framework_tiny/hybrid_ocr/images/54d409b2aa9db5b090affb9bfcca886a8eacd87ae8c7e93b73e7e84c4f9685d9.jpg\nCaptions: Text Knowledge Grounding \nFootnotes: None\n\nVisual Analysis: The image is a split diagram illustrating a conceptual representation of node relationships within knowledge graphs. On the left side of the image, under the heading 'Multi-modal Knowledge Grounding', there is a cluster of nodes connected by lines. The 'Multi-modal Knowledge Grounding' portion shows nodes labeled as 'Beekeeper', 'Bee', and 'Observe', indicating a relational network. The center node is larger and colored in teal, representing a 'Parent Node: Multi-modal Entrance' which connects to smaller 'Child Node(s)' surrounding it. On the right side, labeled 'KG over All Documents', there is another network with nodes connected in a web-like structure with a light purple node marked as a 'Merged Node'. The nodes and lines suggest various relationships across the graph, implying a link between different data points or concepts across multiple documents. The nodes are color-coded to represent different categories or types. The visual style is schematic with pastel colors, and there's no apparent lighting effect as it is a flat diagram. The context implies the use of such knowledge graphs and nodes for structuring information derived from varied data sources in a unified format.",
+    "tokens": 329,
+    "full_doc_id": "doc-c30d6f875eb0503d78831f73cdba39a5",
+    "chunk_order_index": 2,
+    "file_path": "rag_anything_framework_tiny.png",
+    "llm_cache_list": [
+      "default:extract:a5215cf8286115b5ee48c67f203127a4",
+      "default:extract:c2b65390d72c6b9e4c91777768024257"
+    ],
+    "is_multimodal": true,
+    "modal_entity_name": "Knowledge Graph Node Relationships Diagram (image)",
+    "original_type": "image",
+    "page_idx": 0,
+    "create_time": 1768062502,
+    "update_time": 1768062518,
+    "_id": "chunk-4e785400b9fad55e4ed311dea28ec559"
+  },
+  "chunk-05bf50491c9f927c0acae580930b4825": {
+    "content": "\nImage Content Analysis:\nImage Path: /Users/riccardorubini/Devs/AI-platform/RAG-Anything/test_output_e2e/rag_anything_framework_tiny/hybrid_ocr/images/a5ffbc5235077a2a1cf5399c1c7fe311cbb0d582433f58116a9e85c8edbcb205.jpg\nCaptions: Vector Database \nFootnotes: None\n\nVisual Analysis: The image features a stylized representation resembling layers or a stack, possibly symbolizing a database or data structure. The overall composition is minimalistic and abstract, with a subtle gradient coloring in shades of beige, peach, and soft brown. The layers, each slightly offset from the next, suggest movement or depth, consistent with themes of database structures. The visual style is abstract and modern, lacking detailed textures or specific elements. There is no text visible beyond the caption provided, 'Vector Database,' indicating that these layers potentially represent the conceptual layering in databases, important in processing or storing vector data. The image lacks defined lighting, suggesting a flat, evenly distributed tone without shadows. This aligns with modern digital or web-style design, where simplicity and abstraction are utilized to convey technological concepts. No specific activities are depicted due to the abstract nature. It ties into the surrounding content by representing a visual metaphor for a vector database or data framework discussed, accentuating themes related to data processing or storage efficiency in the broader document context.",
+    "tokens": 300,
+    "full_doc_id": "doc-c30d6f875eb0503d78831f73cdba39a5",
+    "chunk_order_index": 3,
+    "file_path": "rag_anything_framework_tiny.png",
+    "llm_cache_list": [
+      "default:extract:773f60d44e843ee26f7f7aee49274c1e",
+      "default:extract:1ce94130e00649c47009d636b8ec5016"
+    ],
+    "is_multimodal": true,
+    "modal_entity_name": "Abstract Layered Database Representation (image)",
+    "original_type": "image",
+    "page_idx": 0,
+    "create_time": 1768062502,
+    "update_time": 1768062515,
+    "_id": "chunk-05bf50491c9f927c0acae580930b4825"
+  },
+  "chunk-cc4958121a34e9f1d1a2ddfdc0c66111": {
+    "content": "\nImage Content Analysis:\nImage Path: /Users/riccardorubini/Devs/AI-platform/RAG-Anything/test_output_e2e/rag_anything_framework_tiny/hybrid_ocr/images/3740bbf980dfcc3bfe88d6bef4266da735dc1a25de6d8c4b9524a2c045db8cee.jpg\nCaptions: None\nFootnotes: None\n\nVisual Analysis: The image depicts a stack of what appears to be three books or notebooks. These objects are arranged in a slightly tilted pile, with one stacked atop another. The visible edges show the pages and covers, suggesting they are paper-based. The top object appears to have a blue cover, while the subsequent items have variations in color, possibly hinting at different cover designs. The lighting is soft, creating a gentle shadow beneath the stack, suggesting a light source coming from above. The visual style is simple and unembellished, focusing on the practical layout of the objects. There is no visible text or discernible markings, and the objects are set against a light, possibly white background, making them the focal point of the image.",
+    "tokens": 243,
+    "full_doc_id": "doc-c30d6f875eb0503d78831f73cdba39a5",
+    "chunk_order_index": 4,
+    "file_path": "rag_anything_framework_tiny.png",
+    "llm_cache_list": [
+      "default:extract:895d2a16113caab5095f94fb53415f23",
+      "default:extract:3eb8f7b20942ea9a9f059ba23cda9157"
+    ],
+    "is_multimodal": true,
+    "modal_entity_name": "stack_of_books_image (image)",
+    "original_type": "image",
+    "page_idx": 0,
+    "create_time": 1768062502,
+    "update_time": 1768062511,
+    "_id": "chunk-cc4958121a34e9f1d1a2ddfdc0c66111"
+  },
+  "chunk-bfe8f7c9f43f54d34cb4cb22543737ea": {
+    "content": "\nImage Content Analysis:\nImage Path: /Users/riccardorubini/Devs/AI-platform/RAG-Anything/test_output_e2e/rag_anything_framework_tiny/hybrid_ocr/images/1d75e7827ed33d53e6c477e08b9dc02bd74beb0be97bff9c3a744155aa7e5e02.jpg\nCaptions: None\nFootnotes: None\n\nVisual Analysis: The image features a stack of papers or documents, arranged horizontally with a slight tilt to the right. The papers appear to be layered one on top of another, creating a cascading effect. The edges of the papers are clearly visible, suggesting the stack is not very thick. Surrounding the stack, there is no other object or person, isolating the papers as the main focus of the image. The lighting is soft and diffused, with a slight gradient of color from top to bottom, giving a subtle dynamic appearance. The visual style is minimalistic, conveying simplicity and clarity. There are no visible texts or markings on the documents, suggesting they are either blank or the text is not the emphasis. The lack of footnotes, captions, or other elements directs attention solely to the stack itself. This minimalistic representation could symbolize organization, documentation, or data consolidation related to the surrounding content discussing experimental results and data tables.",
+    "tokens": 283,
+    "full_doc_id": "doc-c30d6f875eb0503d78831f73cdba39a5",
+    "chunk_order_index": 5,
+    "file_path": "rag_anything_framework_tiny.png",
+    "llm_cache_list": [
+      "default:extract:07be5ba5d1ee6b1f37a0170a59cc2463",
+      "default:extract:8e190a51333e1b0b48c5acd22ac31f87"
+    ],
+    "is_multimodal": true,
+    "modal_entity_name": "Stack of Documents (image)",
+    "original_type": "image",
+    "page_idx": 0,
+    "create_time": 1768062502,
+    "update_time": 1768062518,
+    "_id": "chunk-bfe8f7c9f43f54d34cb4cb22543737ea"
+  },
+  "chunk-2c84ed1c0c6264fc456d84e34f3ea7f4": {
+    "content": "\nImage Content Analysis:\nImage Path: /Users/riccardorubini/Devs/AI-platform/RAG-Anything/test_output_e2e/rag_anything_framework_tiny/hybrid_ocr/images/7d6e3994b2d7cbc80e63dc2fdba9c3b862af7493998f4350379aba64d47a091f.jpg\nCaptions: None\nFootnotes: None\n\nVisual Analysis: The image is a blurred, low-resolution depiction, which makes specific identification of objects or elements challenging. The overall composition appears minimalistic, primarily featuring a vague, circular shape that could resemble a speech bubble or a loop against a plain background. There are no discernible colors or textual components, with the dominant tones being grayscale, suggesting a monochromatic visual style. The lighting appears even with no shadows or highlights. Due to the lack of clear detail, no actions or technical details such as charts or diagrams are visible.",
+    "tokens": 200,
+    "full_doc_id": "doc-c30d6f875eb0503d78831f73cdba39a5",
+    "chunk_order_index": 6,
+    "file_path": "rag_anything_framework_tiny.png",
+    "llm_cache_list": [
+      "default:extract:4b2738b0f6dcc5e13944d3c6ae3939ca",
+      "default:extract:4f74bdefe9b0236c1e1b8e05fc339f25"
+    ],
+    "is_multimodal": true,
+    "modal_entity_name": "Blurry Circular Shape Image (image)",
+    "original_type": "image",
+    "page_idx": 0,
+    "create_time": 1768062502,
+    "update_time": 1768062526,
+    "_id": "chunk-2c84ed1c0c6264fc456d84e34f3ea7f4"
+  },
+  "chunk-1f100c8564afb6e00898e42ea328c6cc": {
+    "content": "\nImage Content Analysis:\nImage Path: /Users/riccardorubini/Devs/AI-platform/RAG-Anything/test_output_e2e/rag_anything_framework_tiny/hybrid_ocr/images/918dc7b8eef5c9d6b50cff9e79cd0074c59a3ac9bb4be0af5200dd318b6949ee.jpg\nCaptions: None\nFootnotes: None\n\nVisual Analysis: The image is highly blurred, consisting of indistinct grayscale elements. Due to the lack of clarity, specific objects, people, or text are not discernible. The composition appears to have areas of light and dark contrast, suggesting potential shapes or textual elements, but these cannot be confirmed due to the blur. Without discernible items, relationships between elements and context-related associations are ambiguous. The visual style is purely grayscale, with no distinct colors visible. No activities or actions are evident. This limits the ability to connect the image to the experimental data or surrounding content context involving technical details such as graphs or tables.",
+    "tokens": 219,
+    "full_doc_id": "doc-c30d6f875eb0503d78831f73cdba39a5",
+    "chunk_order_index": 7,
+    "file_path": "rag_anything_framework_tiny.png",
+    "llm_cache_list": [
+      "default:extract:48ea404b42a8e30bb9f35f1a63b66d1f",
+      "default:extract:3304fcdb8971321007b7b83b95f7bc02"
+    ],
+    "is_multimodal": true,
+    "modal_entity_name": "blurred_grayscale_image (image)",
+    "original_type": "image",
+    "page_idx": 0,
+    "create_time": 1768062502,
+    "update_time": 1768062529,
+    "_id": "chunk-1f100c8564afb6e00898e42ea328c6cc"
+  },
+  "chunk-8f776e6b7023bd462bd9f230ecce96bb": {
+    "content": "\nImage Content Analysis:\nImage Path: /Users/riccardorubini/Devs/AI-platform/RAG-Anything/test_output_e2e/rag_anything_framework_tiny/hybrid_ocr/images/226b71bc642dc0050303588ab6ce4829e5c5359cc674a53530c2b23a07b3df59.jpg\nCaptions: Graph-based Retrieval \nFootnotes: None\n\nVisual Analysis: The image depicts a simple conceptual diagram resembling a network or graph structure. It consists of several circular nodes connected by straight lines, forming a network graph. Each node is colored differently, including muted shades of blue, pink, green, and orange, indicating diversity or different data points or categories. The nodes are interconnected, suggesting relationships or connections between them, which could represent data points in a graph-based database model. The composition is minimalistic with soft colors, creating a clean and abstract visual style. The simplicity of the design indicates a focus on conveying the basic structure of a graph without specific data details. The lighting is even, with no shadows, ensuring clarity. The diagram ties into the surrounding context of data retrieval systems and experimental results, potentially visualizing part of the data structure or methodology discussed in the accompanying content, such as a graph-based retrieval process.",
+    "tokens": 267,
+    "full_doc_id": "doc-c30d6f875eb0503d78831f73cdba39a5",
+    "chunk_order_index": 8,
+    "file_path": "rag_anything_framework_tiny.png",
+    "llm_cache_list": [
+      "default:extract:5ba1efbeeac88b47dbd4e27070f52264",
+      "default:extract:180262d456c29ea2d1c9365faec432fd"
+    ],
+    "is_multimodal": true,
+    "modal_entity_name": "Network Graph Diagram (image)",
+    "original_type": "image",
+    "page_idx": 0,
+    "create_time": 1768062502,
+    "update_time": 1768062530,
+    "_id": "chunk-8f776e6b7023bd462bd9f230ecce96bb"
+  },
+  "chunk-8fc9b58ebd417261ed0fcffa8eeca841": {
+    "content": "\nImage Content Analysis:\nImage Path: /Users/riccardorubini/Devs/AI-platform/RAG-Anything/test_output_e2e/rag_anything_framework_tiny/hybrid_ocr/images/303611f2c10b84e612836ae41cae78f13058a338e415d7b268c149c73c384708.jpg\nCaptions: None\nFootnotes: None\n\nVisual Analysis: The image features a column on the right side comprising four adjacent rectangular boxes in a vertical layout. These boxes are outlined with a thin border and are aligned in a grid pattern. On the left side of the column, the text 'Retrieved Info' is vertically oriented, indicating the likely purpose or categorization of the items within the boxes. The background is a neutral, light color, enhancing the visibility of the text and boxes. The visual style is minimalistic, focusing on clarity and functionality, suggesting a categorization or listing function. There are no people or discernible actions taking place within the image, as it primarily serves an organizational or structural role, possibly related to data or information retrieval, consistent with themes found in technical or research documentation. This relates to the surrounding content of data tables and experimental results, indicating its use in data presentation or referencing retrieval information.",
+    "tokens": 265,
+    "full_doc_id": "doc-c30d6f875eb0503d78831f73cdba39a5",
+    "chunk_order_index": 9,
+    "file_path": "rag_anything_framework_tiny.png",
+    "llm_cache_list": [
+      "default:extract:40af6d5513b53c7a7dbbb3eb4075fcaa",
+      "default:extract:555f196f5674d5604a50631e793967ae"
+    ],
+    "is_multimodal": true,
+    "modal_entity_name": "Retrieved Information Column (image)",
+    "original_type": "image",
+    "page_idx": 0,
+    "create_time": 1768062502,
+    "update_time": 1768062535,
+    "_id": "chunk-8fc9b58ebd417261ed0fcffa8eeca841"
+  },
+  "chunk-e38b1c549e800acb21447e6556cf8041": {
+    "content": "\nImage Content Analysis:\nImage Path: /Users/riccardorubini/Devs/AI-platform/RAG-Anything/test_output_e2e/rag_anything_framework_tiny/hybrid_ocr/images/e125b52f9803e22e45602babdbf97ad8b27850a6009bb3760484eba974143b00.jpg\nCaptions: Embedding-based Retrieval \nFootnotes: None\n\nVisual Analysis: The image shows a simple yet abstract visual representation consisting of several overlapping layers, resembling a stack of papers or thin sheets. These layers appear semi-transparent and are colored in gradients of light blue and peach. The composition is centered, with the layers slightly tilted, creating a sense of depth and motion. The colors are soft, giving a calm and neutral tone. The overall style is minimalist, with a focus on simplicity and abstraction, making no direct references to specific objects or activities. The visual elements may metaphorically relate to concepts of layering, data organization, or structured systems, which could connect to the surrounding content about embedding-based retrieval and multi-model data processing. No text, people, or identifiable objects are present, emphasizing the abstract and conceptual nature of the image.",
+    "tokens": 246,
+    "full_doc_id": "doc-c30d6f875eb0503d78831f73cdba39a5",
+    "chunk_order_index": 10,
+    "file_path": "rag_anything_framework_tiny.png",
+    "llm_cache_list": [
+      "default:extract:551b61b7533d5f1d5bdcc7f2a717a118",
+      "default:extract:a2c7a892716e2bad762806f452ed459c"
+    ],
+    "is_multimodal": true,
+    "modal_entity_name": "Abstract Layered Composition (image)",
+    "original_type": "image",
+    "page_idx": 0,
+    "create_time": 1768062502,
+    "update_time": 1768062536,
+    "_id": "chunk-e38b1c549e800acb21447e6556cf8041"
+  },
+  "chunk-4a4bc1e6100f4074d9f71a8a8c67380e": {
+    "content": "\nImage Content Analysis:\nImage Path: /Users/riccardorubini/Devs/AI-platform/RAG-Anything/test_output_e2e/rag_anything_framework_tiny/hybrid_ocr/images/da69e590142bfb4c85c8bdc508b665e778f66e27bb600dcc17e85940204317be.jpg\nCaptions: None\nFootnotes: None\n\nVisual Analysis: The image displays a grayscale illustration depicting a seemingly abstract composition. In the foreground, a structure resembling a complex architectural or mechanical design is presented, composed predominantly of dark and light gray tones. This structure is composed of multiple interconnected shapes and lines, suggesting a diagrammatic or machine-like element. There are intricate details that hint at a technical representation, possibly related to engineering or computing. In the middle of the composition, there appears to be a central focus which seems visually prominent, possibly a key component within the design. The background is minimally detailed, which helps emphasize the complexity and details of the foreground object. The overall visual style is technical and schematic, suggesting a design or blueprint theme. There are no identifiable human figures, text, or actions portrayed within the image. The lighting is neutral, maintaining uniform brightness across the image.",
+    "tokens": 256,
+    "full_doc_id": "doc-c30d6f875eb0503d78831f73cdba39a5",
+    "chunk_order_index": 11,
+    "file_path": "rag_anything_framework_tiny.png",
+    "llm_cache_list": [
+      "default:extract:9405f7afd1d0c9b6ba8d7d9dd3044e99",
+      "default:extract:8d7bf99b3cec823e70e89ac1c7b006d3"
+    ],
+    "is_multimodal": true,
+    "modal_entity_name": "Abstract Grayscale Technical Diagram (image)",
+    "original_type": "image",
+    "page_idx": 0,
+    "create_time": 1768062502,
+    "update_time": 1768062540,
+    "_id": "chunk-4a4bc1e6100f4074d9f71a8a8c67380e"
+  },
+  "chunk-e1fd6b6a3e4f49c8e06b1856eaba1bb6": {
+    "content": "Header Content Analysis:\nContent: {'type': 'header', 'text': '', 'bbox': [0, 7, 75, 1000], 'page_idx': 0}\n\nAnalysis: The header content presents an empty text element, indicating a lack of descriptive labeling or title that might typically summarize the section's contents effectively. The absence of content suggests that it may serve as a placeholder or is yet to be defined, which can create ambiguity for readers. This void does not contribute to the navigation or structural clarity of the document, particularly when surrounding sections are analytical in nature, discussing experimental results and data analysis. Furthermore, the juxtaposition of an empty header with detailed queries and experimental findings highlights a potential organizational oversight, where the header could have helped contextualize the subsequent sections. As it stands, this header may hinder rather than facilitate comprehension of the document's intended discourse.",
+    "tokens": 177,
+    "full_doc_id": "doc-c30d6f875eb0503d78831f73cdba39a5",
+    "chunk_order_index": 12,
+    "file_path": "rag_anything_framework_tiny.png",
+    "llm_cache_list": [
+      "default:extract:d0f2a70b03ba27cd3b220c0237b9abab",
+      "default:extract:1df341afa04cb68a83fdc082b87f9eaa"
+    ],
+    "is_multimodal": true,
+    "modal_entity_name": "Empty Header Placeholder (header)",
+    "original_type": "header",
+    "page_idx": 0,
+    "create_time": 1768062502,
+    "update_time": 1768062538,
+    "_id": "chunk-e1fd6b6a3e4f49c8e06b1856eaba1bb6"
+  }
+}

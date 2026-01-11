@@ -1,0 +1,32 @@
+{
+  "doc-f893b7c0192e2c0e50cb231f28706871": {
+    "status": "processed",
+    "chunks_count": 13,
+    "chunks_list": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4",
+      "chunk-f4fd0174cd9cf82461f10ebc71c916cb",
+      "chunk-6e47b11e7f9bab88c2cb23a98bf80e75",
+      "chunk-9f2e7c302810b755514d5292473409b2",
+      "chunk-1a3321614d5dc23d8ba3872c2920e72a",
+      "chunk-a6d7d36c2868a36527c361aa5c52a30c",
+      "chunk-a4748cddf83f65b425719cf1e7d31ee5",
+      "chunk-f685ba58c250a838b61a0803abbdf5d2",
+      "chunk-506cf31723152d27c01bd25ab2aac321",
+      "chunk-c0b78b3bff3578dce2c86567648b8430",
+      "chunk-21f47785f628a7fcbb50fe15e45f6c40",
+      "chunk-6dd73a504ffbfc03b6c239f2bd1b6b4b",
+      "chunk-e58d0f43c91e3870d82a4610b6dd1d9a"
+    ],
+    "content_summary": "(each document) \n\nedge Graph \n\nfor VCII \n\nVGB over All Documents \n\n# \n\nMulti-model VCTB \n\nQuery \n\nCould you share insights on the experimental results and data tables? \n\nQuery High/Low-level Keys Extraction \n\nText Encoder \n\nResponse \n\nBased on the ex...",
+    "content_length": 290,
+    "created_at": "2026-01-11T15:31:27.132280+00:00",
+    "updated_at": "2026-01-11T16:33:40+00:00",
+    "file_path": "rag_anything_framework_tiny.png",
+    "track_id": "insert_20260111_163127_a3bc3af0",
+    "metadata": {
+      "processing_start_time": 1768145487,
+      "processing_end_time": 1768145511
+    },
+    "multimodal_processed": true
+  }
+}

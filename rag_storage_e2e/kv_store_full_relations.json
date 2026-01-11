@@ -1,0 +1,657 @@
+{
+  "doc-94e0b66df5d66d352d742569f8e6287b": {
+    "relation_pairs": [
+      [
+        "LOG IN TO ACCOUNT",
+        "Sign-Up Process Flowchart (image)"
+      ],
+      [
+        "Sign-Up Process Flowchart",
+        "Sign-Up Process Flowchart (image)"
+      ],
+      [
+        "SUBMIT FORM",
+        "Sign-Up Process Flowchart (image)"
+      ],
+      [
+        "Sign-Up Process Flowchart (image)",
+        "VALIDATION SUCCESSFUL?"
+      ],
+      [
+        "CREATE ACCOUNT",
+        "Sign-Up Process Flowchart (image)"
+      ],
+      [
+        "SEND WELCOME EMAIL",
+        "Sign-Up Process Flowchart (image)"
+      ],
+      [
+        "NO",
+        "VALIDATION SUCCESSFUL?"
+      ],
+      [
+        "CREATE ACCOUNT",
+        "SEND WELCOME EMAIL"
+      ],
+      [
+        "END",
+        "Sign-Up Process Flowchart (image)"
+      ],
+      [
+        "ENTER SIGN-UP DETAILS",
+        "START"
+      ],
+      [
+        "START",
+        "Sign-Up Process Flowchart (image)"
+      ],
+      [
+        "NO",
+        "Sign-Up Process Flowchart (image)"
+      ],
+      [
+        "ENTER SIGN-UP DETAILS",
+        "SUBMIT FORM"
+      ],
+      [
+        "SUBMIT FORM",
+        "VALIDATION SUCCESSFUL?"
+      ],
+      [
+        "END",
+        "LOG IN TO ACCOUNT"
+      ],
+      [
+        "CREATE ACCOUNT",
+        "VALIDATION SUCCESSFUL?"
+      ],
+      [
+        "ENTER SIGN-UP DETAILS",
+        "Sign-Up Process Flowchart (image)"
+      ],
+      [
+        "LOG IN TO ACCOUNT",
+        "SEND WELCOME EMAIL"
+      ]
+    ],
+    "count": 18,
+    "create_time": 1768062269,
+    "update_time": 1768062269,
+    "_id": "doc-94e0b66df5d66d352d742569f8e6287b"
+  },
+  "doc-c30d6f875eb0503d78831f73cdba39a5": {
+    "relation_pairs": [
+      [
+        "Child Node(s)",
+        "Knowledge Graph Node Relationships Diagram (image)"
+      ],
+      [
+        "Multi-modal Knowledge Grounding",
+        "Observe"
+      ],
+      [
+        "Caption",
+        "Network Graph Diagram (image)"
+      ],
+      [
+        "Visual Style",
+        "blurred_grayscale_image (image)"
+      ],
+      [
+        "Blurry Circular Shape Image (image)",
+        "Plain Background"
+      ],
+      [
+        "Image",
+        "Retrieved Information Column (image)"
+      ],
+      [
+        "Architectural Design",
+        "Grayscale Illustration"
+      ],
+      [
+        "Grayscale Illustration",
+        "Image Content Analysis"
+      ],
+      [
+        "Abstract Layered Composition (image)",
+        "Image Content Analysis"
+      ],
+      [
+        "Circular Shape",
+        "Visual Analysis"
+      ],
+      [
+        "Books",
+        "Notebooks"
+      ],
+      [
+        "Light Source",
+        "stack_of_books_image (image)"
+      ],
+      [
+        "Stack of Documents (image)",
+        "Stack of Papers"
+      ],
+      [
+        "KG over All Documents",
+        "Merged Node"
+      ],
+      [
+        "Equation Info",
+        "Structured Content List"
+      ],
+      [
+        "Abstract Layered Database Representation (image)",
+        "Image Path"
+      ],
+      [
+        "Low-Resolution Image",
+        "Visual Analysis"
+      ],
+      [
+        "Abstract Layered Composition (image)",
+        "Embedding-Based Retrieval"
+      ],
+      [
+        "Document Structure",
+        "Header Content"
+      ],
+      [
+        "Multi-Modal Content Parsing",
+        "Multi-modal Content Parsing Diagram (image)"
+      ],
+      [
+        "Books",
+        "stack_of_books_image (image)"
+      ],
+      [
+        "Document Structure",
+        "Experimental Results"
+      ],
+      [
+        "Network Graph Diagram (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Multi-Modal Info Processing",
+        "Text Info"
+      ],
+      [
+        "Embedding-Based Retrieval",
+        "Image Content Analysis"
+      ],
+      [
+        "Knowledge Graph Node Relationships Diagram (image)",
+        "Multi-modal Knowledge Grounding"
+      ],
+      [
+        "Multi-modal Content Parsing Diagram (image)",
+        "Structured Content List"
+      ],
+      [
+        "Abstract Grayscale Technical Diagram (image)",
+        "Architectural Design"
+      ],
+      [
+        "Image Info",
+        "Multi-modal Content Parsing Diagram (image)"
+      ],
+      [
+        "Layers",
+        "Visual Analysis"
+      ],
+      [
+        "Abstract Visual Representation",
+        "Visual Analysis"
+      ],
+      [
+        "Technical Details",
+        "blurred_grayscale_image (image)"
+      ],
+      [
+        "Image Caption & Metadata Extraction",
+        "Multi-modal Content Parsing Diagram (image)"
+      ],
+      [
+        "Blurred Image",
+        "Technical Details"
+      ],
+      [
+        "Graph-Based Multi-Model Knowledge Grounding",
+        "Multi-modal Content Parsing Diagram (image)"
+      ],
+      [
+        "Multi-Modal Info Processing",
+        "Textual Multi-Modal Info"
+      ],
+      [
+        "Image",
+        "Image Content Analysis"
+      ],
+      [
+        "Data Presentation",
+        "Retrieved Information Column (image)"
+      ],
+      [
+        "Abstract Layered Database Representation (image)",
+        "Layers"
+      ],
+      [
+        "Bee",
+        "Multi-modal Knowledge Grounding"
+      ],
+      [
+        "Abstract Visual Style",
+        "Visual Analysis"
+      ],
+      [
+        "Retrieved Info",
+        "Retrieved Information Column (image)"
+      ],
+      [
+        "Multi-modal Content Parsing Diagram (image)",
+        "Table Info"
+      ],
+      [
+        "Documents",
+        "Stack of Documents (image)"
+      ],
+      [
+        "Abstract Layered Database Representation (image)",
+        "Abstract Visual Style"
+      ],
+      [
+        "Abstract Layered Composition (image)",
+        "Image Path"
+      ],
+      [
+        "Books",
+        "Paper"
+      ],
+      [
+        "Data Structure",
+        "Network Graph Diagram (image)"
+      ],
+      [
+        "Graph-Based Retrieval",
+        "Image Content"
+      ],
+      [
+        "Abstract Layered Database Representation (image)",
+        "Vector Database"
+      ],
+      [
+        "Abstract Grayscale Technical Diagram (image)",
+        "Mechanical Design"
+      ],
+      [
+        "Structured Content List",
+        "Table Info"
+      ],
+      [
+        "Abstract Layered Database Representation (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Gradient Coloring",
+        "Visual Analysis"
+      ],
+      [
+        "Image Info",
+        "Structured Content List"
+      ],
+      [
+        "Blurred Image",
+        "Visual Analysis"
+      ],
+      [
+        "Minimalistic Design",
+        "Network Graph Diagram (image)"
+      ],
+      [
+        "Lighting",
+        "Stack of Papers"
+      ],
+      [
+        "Hierarchical Text Extraction",
+        "Structured Content List"
+      ],
+      [
+        "Minimalistic Design",
+        "Visual Analysis"
+      ],
+      [
+        "Analysis Section",
+        "Empty Header Placeholder (header)"
+      ],
+      [
+        "Abstract Layered Composition (image)",
+        "Layers"
+      ],
+      [
+        "Knowledge Graph Node Relationships Diagram (image)",
+        "Node Relationships"
+      ],
+      [
+        "Data Analysis",
+        "Empty Header Placeholder (header)"
+      ],
+      [
+        "Image Content Analysis",
+        "Image Path"
+      ],
+      [
+        "Abstract Grayscale Technical Diagram (image)",
+        "Image Path"
+      ],
+      [
+        "Grayscale Elements",
+        "blurred_grayscale_image (image)"
+      ],
+      [
+        "Hierarchical Text Extraction",
+        "Multi-modal Content Parsing Diagram (image)"
+      ],
+      [
+        "Abstract Grayscale Technical Diagram (image)",
+        "Image Content Analysis"
+      ],
+      [
+        "Blurred Image",
+        "blurred_grayscale_image (image)"
+      ],
+      [
+        "Document Structure",
+        "Empty Header Placeholder (header)"
+      ],
+      [
+        "Blurry Circular Shape Image (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Empty Header Placeholder (header)",
+        "Header Content"
+      ],
+      [
+        "Multi-modal Content Parsing Diagram (image)",
+        "Table Structure & Content Parsing"
+      ],
+      [
+        "Retrieved Information Column (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Abstract Layered Composition (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Abstract Layered Database Representation (image)",
+        "Gradient Coloring"
+      ],
+      [
+        "Image Content Analysis",
+        "stack_of_books_image (image)"
+      ],
+      [
+        "Blurry Circular Shape Image (image)",
+        "Low-Resolution Image"
+      ],
+      [
+        "Data Presentation",
+        "Rectangular Boxes"
+      ],
+      [
+        "Knowledge Graph Node Relationships Diagram (image)",
+        "Observe"
+      ],
+      [
+        "Rectangular Boxes",
+        "Retrieved Info"
+      ],
+      [
+        "Graph-Based Retrieval",
+        "Network Graph Diagram (image)"
+      ],
+      [
+        "Image Path",
+        "Visual Analysis"
+      ],
+      [
+        "Books",
+        "Light Source"
+      ],
+      [
+        "Abstract Layered Composition (image)",
+        "Soft Colors"
+      ],
+      [
+        "Grayscale Illustration",
+        "Mechanical Design"
+      ],
+      [
+        "Image Content",
+        "Network Graph Diagram (image)"
+      ],
+      [
+        "Network Graph",
+        "Network Graph Diagram (image)"
+      ],
+      [
+        "Notebooks",
+        "stack_of_books_image (image)"
+      ],
+      [
+        "Lighting",
+        "Stack of Documents (image)"
+      ],
+      [
+        "Network Graph",
+        "Visual Analysis"
+      ],
+      [
+        "Multi-modal Content Parsing Diagram (image)",
+        "Text Info"
+      ],
+      [
+        "Image Content Analysis",
+        "Layer"
+      ],
+      [
+        "Abstract Grayscale Technical Diagram (image)",
+        "Central Focus"
+      ],
+      [
+        "Image Content Analysis",
+        "Vector Database"
+      ],
+      [
+        "Caption",
+        "Image Content"
+      ],
+      [
+        "Rectangular Boxes",
+        "Retrieved Information Column (image)"
+      ],
+      [
+        "Multi-Modal Info Processing",
+        "Multi-modal Content Parsing Diagram (image)"
+      ],
+      [
+        "Image Path",
+        "blurred_grayscale_image (image)"
+      ],
+      [
+        "Multi-modal Content Parsing Diagram (image)",
+        "Textual Multi-Modal Info"
+      ],
+      [
+        "Beekeeper",
+        "Knowledge Graph Node Relationships Diagram (image)"
+      ],
+      [
+        "Analysis Section",
+        "Header Content"
+      ],
+      [
+        "Data Analysis",
+        "Document Structure"
+      ],
+      [
+        "Graph-Based Multi-Model Knowledge Grounding",
+        "Image Content Analysis"
+      ],
+      [
+        "Blurry Circular Shape Image (image)",
+        "Circular Shape"
+      ],
+      [
+        "Books",
+        "Image Content Analysis"
+      ],
+      [
+        "Multi-modal Content Parsing Diagram (image)",
+        "VLM/LLM"
+      ],
+      [
+        "Bee",
+        "Knowledge Graph Node Relationships Diagram (image)"
+      ],
+      [
+        "Abstract Grayscale Technical Diagram (image)",
+        "Grayscale Illustration"
+      ],
+      [
+        "Empty Header Placeholder (header)",
+        "Experimental Results"
+      ],
+      [
+        "Abstract Visual Representation",
+        "Layers"
+      ],
+      [
+        "Image Content Analysis",
+        "Multi-Modal Content Parsing"
+      ],
+      [
+        "Knowledge Graph Node Relationships Diagram (image)",
+        "Merged Node"
+      ],
+      [
+        "Image Content Analysis",
+        "blurred_grayscale_image (image)"
+      ],
+      [
+        "Blurred Image",
+        "Grayscale Elements"
+      ],
+      [
+        "Multi-modal Knowledge Grounding",
+        "Node Relationships"
+      ],
+      [
+        "Abstract Layered Database Representation (image)",
+        "Image Content Analysis"
+      ],
+      [
+        "Blurred Image",
+        "Blurry Circular Shape Image (image)"
+      ],
+      [
+        "Stack of Documents (image)",
+        "Visual Style"
+      ],
+      [
+        "Knowledge Graph Node Relationships Diagram (image)",
+        "Parent Node: Multi-modal Entrance"
+      ],
+      [
+        "Blurred Image",
+        "Image Content Analysis"
+      ],
+      [
+        "LaTeX Equation Recognition",
+        "Multi-modal Content Parsing Diagram (image)"
+      ],
+      [
+        "Central Focus",
+        "Foreground Structure"
+      ],
+      [
+        "Equation Info",
+        "Multi-modal Content Parsing Diagram (image)"
+      ],
+      [
+        "Foreground Structure",
+        "Grayscale Illustration"
+      ],
+      [
+        "Image Path",
+        "Retrieved Information Column (image)"
+      ],
+      [
+        "Child Node(s)",
+        "Parent Node: Multi-modal Entrance"
+      ],
+      [
+        "KG over All Documents",
+        "Knowledge Graph Node Relationships Diagram (image)"
+      ],
+      [
+        "Plain Background",
+        "Visual Analysis"
+      ],
+      [
+        "Image Content Analysis",
+        "Multi-modal Content Parsing Diagram (image)"
+      ],
+      [
+        "Abstract Layered Composition (image)",
+        "Abstract Visual Representation"
+      ],
+      [
+        "Abstract Grayscale Technical Diagram (image)",
+        "Foreground Structure"
+      ],
+      [
+        "Stack of Papers",
+        "Visual Style"
+      ],
+      [
+        "Blurred Image",
+        "Visual Style"
+      ],
+      [
+        "Beekeeper",
+        "Multi-modal Knowledge Grounding"
+      ],
+      [
+        "Data Structure",
+        "Network Graph"
+      ],
+      [
+        "Paper",
+        "stack_of_books_image (image)"
+      ],
+      [
+        "Blurry Circular Shape Image (image)",
+        "Image Content Analysis"
+      ],
+      [
+        "Documents",
+        "Stack of Papers"
+      ],
+      [
+        "Image Content Analysis",
+        "Visual Analysis"
+      ],
+      [
+        "Image Content Analysis",
+        "Retrieved Information Column (image)"
+      ]
+    ],
+    "count": 142,
+    "update_time": 1768062571,
+    "_id": "doc-c30d6f875eb0503d78831f73cdba39a5"
+  }
+}

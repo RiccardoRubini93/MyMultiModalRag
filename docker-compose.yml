@@ -1,0 +1,58 @@
+# RAG-Anything Chat Interface
+# Docker Compose configuration
+
+services:
+  rag-backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rag-anything-chat
+    ports:
+      - "8000:8000"
+    environment:
+      # Required: API Key for LLM (OpenAI compatible)
+      - LLM_BINDING_API_KEY=${LLM_BINDING_API_KEY}
+      # Optional: Custom API endpoint (defaults to OpenAI)
+      - LLM_BINDING_HOST=${LLM_BINDING_HOST:-https://api.openai.com/v1}
+      # Model configuration
+      - LLM_MODEL=${LLM_MODEL:-gpt-4o-mini}
+      - VISION_MODEL=${VISION_MODEL:-gpt-4o}
+      - EMBEDDING_MODEL=${EMBEDDING_MODEL:-text-embedding-3-large}
+      - EMBEDDING_DIM=${EMBEDDING_DIM:-3072}
+      # Storage directories
+      - RAG_STORAGE_DIR=/app/rag_storage
+      - OUTPUT_DIR=/app/ui_output
+      # Server configuration
+      - HOST=0.0.0.0
+      - PORT=8000
+      # MinerU configuration - force CPU to avoid GPU issues
+      - CUDA_VISIBLE_DEVICES=""
+      - MINERU_DEVICE=cpu
+    volumes:
+      # Persist RAG storage between container restarts
+      - ./rag_storage:/app/rag_storage
+      - ./ui_output:/app/ui_output
+      # Cache HuggingFace models to avoid re-downloading
+      - hf_cache:/root/.cache/huggingface
+    # Increase resources for VLM processing
+    deploy:
+      resources:
+        limits:
+          memory: 8G
+        reservations:
+          memory: 4G
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+
+volumes:
+  hf_cache:
+
+# Optional: Add volume definitions for named volumes
+# volumes:
+#   rag_storage:
+#   ui_output:

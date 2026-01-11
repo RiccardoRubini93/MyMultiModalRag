@@ -1,0 +1,345 @@
+[
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.0,
+                0.009,
+                0.076,
+                1.0
+            ],
+            "angle": 0,
+            "content": ""
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.076,
+                0.144,
+                0.101,
+                0.234
+            ],
+            "angle": 0,
+            "content": ""
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.116,
+                0.069,
+                0.287,
+                0.104
+            ],
+            "angle": 0,
+            "content": "Multi-modal Content Parsing"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.116,
+                0.148,
+                0.489,
+                0.966
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.387,
+                0.069,
+                0.67,
+                0.105
+            ],
+            "angle": 0,
+            "content": "Graph-based Multi-model Knowledge Grounding"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.484,
+                0.105,
+                0.574,
+                0.134
+            ],
+            "angle": 0,
+            "content": "(each document)"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.5,
+                0.181,
+                0.61,
+                0.211
+            ],
+            "angle": 0,
+            "content": "Text Knowledge Grounding"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.5,
+                0.213,
+                0.75,
+                0.648
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.614,
+                0.142,
+                0.671,
+                0.174
+            ],
+            "angle": 0,
+            "content": "edge Graph"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.614,
+                0.678,
+                0.703,
+                0.706
+            ],
+            "angle": 0,
+            "content": "Vector Database"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.579,
+                0.715,
+                0.616,
+                0.74
+            ],
+            "angle": 0,
+            "content": "for VCII"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.577,
+                0.752,
+                0.624,
+                0.822
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.687,
+                0.735,
+                0.74,
+                0.784
+            ],
+            "angle": 0,
+            "content": "VGB over All Documents"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.653,
+                0.792,
+                0.664,
+                0.884
+            ],
+            "angle": 0,
+            "content": "#"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.564,
+                0.854,
+                0.632,
+                0.875
+            ],
+            "angle": 0,
+            "content": "Multi-model VCTB"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.574,
+                0.89,
+                0.62,
+                0.953
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.686,
+                0.8,
+                0.738,
+                0.886
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.768,
+                0.057,
+                0.788,
+                0.103
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.79,
+                0.069,
+                0.826,
+                0.104
+            ],
+            "angle": 0,
+            "content": "Query"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.778,
+                0.116,
+                0.908,
+                0.209
+            ],
+            "angle": 0,
+            "content": "Could you share insights on the experimental results and data tables?"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.795,
+                0.267,
+                0.814,
+                0.295
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.815,
+                0.272,
+                0.974,
+                0.298
+            ],
+            "angle": 0,
+            "content": "Query High/Low-level Keys Extraction"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.825,
+                0.36,
+                0.874,
+                0.45
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.804,
+                0.451,
+                0.896,
+                0.477
+            ],
+            "angle": 0,
+            "content": "Graph-based Retrieval"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.899,
+                0.369,
+                0.944,
+                0.656
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.8,
+                0.559,
+                0.879,
+                0.586
+            ],
+            "angle": 0,
+            "content": "Text Encoder"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.825,
+                0.631,
+                0.865,
+                0.699
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.807,
+                0.705,
+                0.88,
+                0.755
+            ],
+            "angle": 0,
+            "content": "Embedding-based Retrieval"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.91,
+                0.871,
+                0.961,
+                0.9
+            ],
+            "angle": 0,
+            "content": "Response"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.964,
+                0.862,
+                0.991,
+                0.902
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.848,
+                0.907,
+                0.993,
+                0.97
+            ],
+            "angle": 0,
+            "content": "Based on the experimental data, the results revealed..."
+        }
+    ]
+]

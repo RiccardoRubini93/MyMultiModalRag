@@ -1,0 +1,310 @@
+[
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            75,
+            143,
+            100,
+            232
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/622a22a3c8f2b446b74e8b2d05dc274c1f6bc6597a29255a95a1bec94f3527f7.jpg",
+        "image_caption": [
+            "Multi-modal Content Parsing ",
+            "Graph-based Multi-model Knowledge Grounding "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            115,
+            147,
+            488,
+            963
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(each document) ",
+        "bbox": [
+            483,
+            103,
+            573,
+            132
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/54d409b2aa9db5b090affb9bfcca886a8eacd87ae8c7e93b73e7e84c4f9685d9.jpg",
+        "image_caption": [
+            "Text Knowledge Grounding "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            500,
+            210,
+            750,
+            645
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "edge Graph ",
+        "bbox": [
+            613,
+            140,
+            669,
+            173
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "for VCII ",
+        "bbox": [
+            578,
+            712,
+            615,
+            738
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/a5ffbc5235077a2a1cf5399c1c7fe311cbb0d582433f58116a9e85c8edbcb205.jpg",
+        "image_caption": [
+            "Vector Database "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            576,
+            749,
+            623,
+            819
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "VGB over All Documents ",
+        "bbox": [
+            685,
+            734,
+            738,
+            782
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "# ",
+        "bbox": [
+            652,
+            789,
+            663,
+            881
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Multi-model VCTB ",
+        "bbox": [
+            562,
+            852,
+            631,
+            874
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/3740bbf980dfcc3bfe88d6bef4266da735dc1a25de6d8c4b9524a2c045db8cee.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            573,
+            889,
+            618,
+            952
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/1d75e7827ed33d53e6c477e08b9dc02bd74beb0be97bff9c3a744155aa7e5e02.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            685,
+            797,
+            737,
+            885
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/7d6e3994b2d7cbc80e63dc2fdba9c3b862af7493998f4350379aba64d47a091f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            767,
+            55,
+            786,
+            99
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Query ",
+        "bbox": [
+            788,
+            66,
+            825,
+            103
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Could you share insights on the experimental results and data tables? ",
+        "bbox": [
+            777,
+            114,
+            907,
+            206
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/918dc7b8eef5c9d6b50cff9e79cd0074c59a3ac9bb4be0af5200dd318b6949ee.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            794,
+            265,
+            812,
+            291
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Query High/Low-level Keys Extraction ",
+        "bbox": [
+            814,
+            269,
+            972,
+            295
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/226b71bc642dc0050303588ab6ce4829e5c5359cc674a53530c2b23a07b3df59.jpg",
+        "image_caption": [
+            "Graph-based Retrieval "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            823,
+            357,
+            873,
+            446
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/303611f2c10b84e612836ae41cae78f13058a338e415d7b268c149c73c384708.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            897,
+            365,
+            943,
+            653
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Text Encoder ",
+        "bbox": [
+            799,
+            557,
+            878,
+            583
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/e125b52f9803e22e45602babdbf97ad8b27850a6009bb3760484eba974143b00.jpg",
+        "image_caption": [
+            "Embedding-based Retrieval "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            823,
+            630,
+            863,
+            697
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Response ",
+        "bbox": [
+            908,
+            870,
+            959,
+            896
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/da69e590142bfb4c85c8bdc508b665e778f66e27bb600dcc17e85940204317be.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            963,
+            859,
+            990,
+            900
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Based on the experimental data, the results revealed... ",
+        "bbox": [
+            847,
+            904,
+            991,
+            966
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            0,
+            7,
+            75,
+            1000
+        ],
+        "page_idx": 0
+    }
+]

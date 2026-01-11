@@ -1,0 +1,47 @@
+{
+  "VCII<SEP>VGB": {
+    "chunk_ids": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4"
+    ],
+    "count": 1,
+    "create_time": 1768145510,
+    "update_time": 1768145510,
+    "_id": "VCII<SEP>VGB"
+  },
+  "Multi-model VCTB<SEP>Text Encoder": {
+    "chunk_ids": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4"
+    ],
+    "count": 1,
+    "create_time": 1768145510,
+    "update_time": 1768145510,
+    "_id": "Multi-model VCTB<SEP>Text Encoder"
+  },
+  "Data Tables<SEP>experimental data": {
+    "chunk_ids": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4"
+    ],
+    "count": 1,
+    "create_time": 1768145510,
+    "update_time": 1768145510,
+    "_id": "Data Tables<SEP>experimental data"
+  },
+  "Graph<SEP>experimental results": {
+    "chunk_ids": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4"
+    ],
+    "count": 1,
+    "create_time": 1768145510,
+    "update_time": 1768145510,
+    "_id": "Graph<SEP>experimental results"
+  },
+  "Experimental Results<SEP>VCII": {
+    "chunk_ids": [
+      "chunk-4b035638568b88fec40a9896d0d89cc4"
+    ],
+    "count": 1,
+    "create_time": 1768145510,
+    "update_time": 1768145510,
+    "_id": "Experimental Results<SEP>VCII"
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "doc-f893b7c0192e2c0e50cb231f28706871": {
+    "relation_pairs": [
+      [
+        "Image",
+        "Vertical Block Diagram with Text (image)"
+      ],
+      [
+        "Diagram",
+        "Graph-Based Retrieval"
+      ],
+      [
+        "Experimental Results Header (header)",
+        "VGB"
+      ],
+      [
+        "Parent Node",
+        "Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)"
+      ],
+      [
+        "Image Content Analysis",
+        "Visual Representation of Data Layers (image)"
+      ],
+      [
+        "Abstract Visualization of Data Interactions (image)",
+        "Complex Dataset"
+      ],
+      [
+        "Abstract Representation",
+        "Blurry Graphic"
+      ],
+      [
+        "Multi-model VCTB",
+        "Visual Representation of Data Layers (image)"
+      ],
+      [
+        "Abstract Layered Structure (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Image Path",
+        "Thumbs-Up Silhouette (image)"
+      ],
+      [
+        "Cyclical Diagram of Analytical Process (image)",
+        "Image Path"
+      ],
+      [
+        "Black and White Abstract Shape",
+        "Image Content Analysis"
+      ],
+      [
+        "Graph-Based Retrieval",
+        "Graph-Based Retrieval Diagram (image)"
+      ],
+      [
+        "Thumbs-Up Gesture",
+        "Thumbs-Up Silhouette (image)"
+      ],
+      [
+        "Cyclical Diagram of Analytical Process (image)",
+        "Grayscale Colors"
+      ],
+      [
+        "Query High/Low-level Keys Extraction",
+        "Visual Representation of Data Layers (image)"
+      ],
+      [
+        "Embedding-Based Retrieval",
+        "Image Content Analysis"
+      ],
+      [
+        "Graph-Based Retrieval Diagram (image)",
+        "Image Path"
+      ],
+      [
+        "Image Caption & Metadata Extraction",
+        "Structured Content List"
+      ],
+      [
+        "Image Path",
+        "Multi-modal Content Parsing Framework Diagram (image)"
+      ],
+      [
+        "Graph-Based Retrieval Diagram (image)",
+        "VCII"
+      ],
+      [
+        "Header Content",
+        "VCTB"
+      ],
+      [
+        "Soft Lighting",
+        "Visual Analysis"
+      ],
+      [
+        "Image Content Analysis",
+        "Vertical Block Diagram with Text (image)"
+      ],
+      [
+        "Cyclical Diagram of Analytical Process (image)",
+        "Data Tables"
+      ],
+      [
+        "Beekeeper",
+        "Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)"
+      ],
+      [
+        "Child Nodes",
+        "Parent Node"
+      ],
+      [
+        "Abstract Representation",
+        "Abstract Visualization of Data Interactions (image)"
+      ],
+      [
+        "Complex Dataset",
+        "Indiscernible Forms"
+      ],
+      [
+        "Abstract Visualization of Data Interactions (image)",
+        "Machinery"
+      ],
+      [
+        "Multi-model VCTB",
+        "Query High/Low-level Keys Extraction"
+      ],
+      [
+        "Stack of Papers",
+        "Visual Analysis"
+      ],
+      [
+        "Tidy Arrangement",
+        "Vertical Block Diagram with Text (image)"
+      ],
+      [
+        "Header Content",
+        "VGB"
+      ],
+      [
+        "Multi-modal Info Processing",
+        "Multi-modal Processors"
+      ],
+      [
+        "KG over All Documents",
+        "Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)"
+      ],
+      [
+        "Soft Lighting",
+        "Stack of White Paper Sheets (image)"
+      ],
+      [
+        "Reporting Methods",
+        "Stack of White Paper Sheets (image)"
+      ],
+      [
+        "Human Hand",
+        "Thumbs-Up Silhouette (image)"
+      ],
+      [
+        "Child Nodes",
+        "Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)"
+      ],
+      [
+        "Image Content Analysis",
+        "Reporting Methods"
+      ],
+      [
+        "Analytical Process",
+        "Cyclical Diagram"
+      ],
+      [
+        "Footnotes",
+        "Thumbs-Up Silhouette (image)"
+      ],
+      [
+        "Merged Node",
+        "Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)"
+      ],
+      [
+        "Footnotes",
+        "Image Content Analysis"
+      ],
+      [
+        "Image",
+        "Image Content Analysis"
+      ],
+      [
+        "Cyclical Diagram",
+        "Grayscale Colors"
+      ],
+      [
+        "Abstract Visualization of Data Interactions (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Black and White Abstract Shape",
+        "Thumbs-Up Silhouette (image)"
+      ],
+      [
+        "Multi-modal Info Processing",
+        "Textual Multi-modal Info"
+      ],
+      [
+        "LaTeX Equation Recognition",
+        "Multi-modal Content Parsing Framework Diagram (image)"
+      ],
+      [
+        "Connected Squares",
+        "Vertical Block Diagram with Text (image)"
+      ],
+      [
+        "Abstract Visualization of Data Interactions (image)",
+        "Blurry Graphic"
+      ],
+      [
+        "Image Content Analysis",
+        "Papers or Documents"
+      ],
+      [
+        "Vertical Block Diagram with Text (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Data Points",
+        "Vertical Block Diagram with Text (image)"
+      ],
+      [
+        "Image Caption & Metadata Extraction",
+        "Multi-modal Content Parsing Framework Diagram (image)"
+      ],
+      [
+        "Cyclical Diagram",
+        "Data Tables"
+      ],
+      [
+        "Multi-modal Content Parsing Framework Diagram (image)",
+        "Table Structure & Content Parsing"
+      ],
+      [
+        "Data Collection",
+        "Stack of White Paper Sheets (image)"
+      ],
+      [
+        "Cyclical Diagram of Analytical Process (image)",
+        "Technical Theme"
+      ],
+      [
+        "Papers or Documents",
+        "White"
+      ],
+      [
+        "Diagram",
+        "VGB"
+      ],
+      [
+        "Multi-modal Content Parsing Framework Diagram (image)",
+        "Multi-modal Processors"
+      ],
+      [
+        "Structured Content List",
+        "Table Structure & Content Parsing"
+      ],
+      [
+        "Visual Analysis",
+        "Visual Representation of Data Layers (image)"
+      ],
+      [
+        "Stack of Papers",
+        "Visual Representation of Data Layers (image)"
+      ],
+      [
+        "Abstract Visualization of Data Interactions (image)",
+        "Indiscernible Forms"
+      ],
+      [
+        "Black and White Abstract Shape",
+        "Thumbs-Up Gesture"
+      ],
+      [
+        "Image Content Analysis",
+        "stack_of_documents_image (image)"
+      ],
+      [
+        "Complex Dataset",
+        "Machinery"
+      ],
+      [
+        "Image Content Analysis",
+        "Thumbs-Up Silhouette (image)"
+      ],
+      [
+        "Diagram",
+        "Nodes"
+      ],
+      [
+        "Observe",
+        "Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)"
+      ],
+      [
+        "Image Path",
+        "Vertical Block Diagram with Text (image)"
+      ],
+      [
+        "Image Content Analysis",
+        "Multi-modal Content Parsing Framework Diagram (image)"
+      ],
+      [
+        "Multi-modal Content Parsing Framework Diagram (image)",
+        "Textual Multi-modal Info"
+      ],
+      [
+        "Hybrid OCR",
+        "Image Content Analysis"
+      ],
+      [
+        "Image Content Analysis",
+        "Image Path"
+      ],
+      [
+        "Diagram",
+        "Graph-Based Retrieval Diagram (image)"
+      ],
+      [
+        "Abstract Layered Structure (image)",
+        "Layered Information System"
+      ],
+      [
+        "Diagram",
+        "Lines"
+      ],
+      [
+        "Hybrid OCR",
+        "Multi-modal Content Parsing Framework Diagram (image)"
+      ],
+      [
+        "Image Content Analysis",
+        "Visual Analysis"
+      ],
+      [
+        "Neutral Background",
+        "Stack of White Paper Sheets (image)"
+      ],
+      [
+        "Embedding-Based Retrieval",
+        "Stack of White Paper Sheets (image)"
+      ],
+      [
+        "Color Palette",
+        "Graph-Based Retrieval Diagram (image)"
+      ],
+      [
+        "Experimental Results Header (header)",
+        "Header Content"
+      ],
+      [
+        "Caption",
+        "Graph-Based Retrieval Diagram (image)"
+      ],
+      [
+        "KG over All Documents",
+        "Multi-modal Knowledge Grounding"
+      ],
+      [
+        "Soft Lighting",
+        "Visual Representation of Data Layers (image)"
+      ],
+      [
+        "Diagram",
+        "Multi-Model VCTB"
+      ],
+      [
+        "Soft Lighting",
+        "White Sheets of Paper"
+      ],
+      [
+        "Cyclical Diagram",
+        "Technical Theme"
+      ],
+      [
+        "Image Path",
+        "Visual Representation of Data Layers (image)"
+      ],
+      [
+        "Abstract Layered Structure (image)",
+        "Image"
+      ],
+      [
+        "Analytical Process",
+        "Cyclical Diagram of Analytical Process (image)"
+      ],
+      [
+        "Black and White Abstract Shape",
+        "Human Hand"
+      ],
+      [
+        "Diagram",
+        "Visual Style"
+      ],
+      [
+        "Graph-Based Retrieval Diagram (image)",
+        "Multi-Model VCTB"
+      ],
+      [
+        "Merged Node",
+        "Multi-modal Knowledge Grounding"
+      ],
+      [
+        "Image Content Analysis",
+        "Stack of White Paper Sheets (image)"
+      ],
+      [
+        "Text Entity Info",
+        "Textual Multi-modal Info"
+      ],
+      [
+        "Graph-Based Retrieval Diagram (image)",
+        "Visual Style"
+      ],
+      [
+        "Stack of White Paper Sheets (image)",
+        "White Sheets of Paper"
+      ],
+      [
+        "Abstract Layered Structure (image)",
+        "Image Content Analysis"
+      ],
+      [
+        "Abstract Representation",
+        "Complex Dataset"
+      ],
+      [
+        "Graph-Based Retrieval Diagram (image)",
+        "VGB"
+      ],
+      [
+        "Multi-model VCTB",
+        "Stack of Papers"
+      ],
+      [
+        "Graph-Based Retrieval Diagram (image)",
+        "Nodes"
+      ],
+      [
+        "Multi-modal Knowledge Grounding",
+        "Visual Diagram of Multi-modal Knowledge Grounding and Document Knowledge Graph (image)"
+      ],
+      [
+        "Cyclical Diagram",
+        "Cyclical Diagram of Analytical Process (image)"
+      ],
+      [
+        "Graph-Based Retrieval Diagram (image)",
+        "Image Content Analysis"
+      ],
+      [
+        "Papers or Documents",
+        "Soft and Diffuse Lighting"
+      ],
+      [
+        "Layered Information System",
+        "Vector Database"
+      ],
+      [
+        "Color Palette",
+        "Diagram"
+      ],
+      [
+        "LaTeX Equation Recognition",
+        "Structured Content List"
+      ],
+      [
+        "Diagram",
+        "VCII"
+      ],
+      [
+        "Multi-modal Content Parsing Framework Diagram (image)",
+        "Text Entity Info"
+      ],
+      [
+        "Light Blue",
+        "Papers or Documents"
+      ],
+      [
+        "Caption",
+        "Diagram"
+      ],
+      [
+        "Graph-Based Retrieval Diagram (image)",
+        "Lines"
+      ],
+      [
+        "Beekeeper",
+        "Observe"
+      ],
+      [
+        "Papers or Documents",
+        "stack_of_documents_image (image)"
+      ],
+      [
+        "Visual Analysis",
+        "stack_of_documents_image (image)"
+      ],
+      [
+        "Abstract Layered Structure (image)",
+        "Vector Database"
+      ],
+      [
+        "Multi-modal Content Parsing Framework Diagram (image)",
+        "Structured Content List"
+      ],
+      [
+        "Experimental Results Header (header)",
+        "VCTB"
+      ],
+      [
+        "Data Collection",
+        "Image Content Analysis"
+      ],
+      [
+        "Tidy Arrangement",
+        "Visual Analysis"
+      ],
+      [
+        "Neutral Background",
+        "White Sheets of Paper"
+      ],
+      [
+        "White",
+        "stack_of_documents_image (image)"
+      ],
+      [
+        "Captions",
+        "Thumbs-Up Silhouette (image)"
+      ],
+      [
+        "Connected Squares",
+        "Data Points"
+      ],
+      [
+        "Captions",
+        "Image Content Analysis"
+      ],
+      [
+        "Light Blue",
+        "stack_of_documents_image (image)"
+      ],
+      [
+        "Soft and Diffuse Lighting",
+        "stack_of_documents_image (image)"
+      ],
+      [
+        "Multi-modal Content Parsing Framework Diagram (image)",
+        "Multi-modal Info Processing"
+      ]
+    ],
+    "count": 138,
+    "update_time": 1768145620,
+    "_id": "doc-f893b7c0192e2c0e50cb231f28706871"
+  }
+}
